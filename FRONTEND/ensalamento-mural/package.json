@@ -1,0 +1,9 @@
+{
+  "name": "ensalamento-mural",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@microsoft/signalr": "^8.0.7"
+  }
+}

@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#12243a" />
+    <title>Mural de ensalamento</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body class="dashboard-page">
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Mural de ensalamento">
+          <span class="brand-mark">S</span>
+          <span>
+            <strong>Ensalamento</strong>
+            <small>Mural da unidade</small>
+          </span>
+        </a>
+        <nav class="topbar-actions" aria-label="Navegação principal">
+          <button class="topbar-link" type="button" data-screen="dashboard-view"
+                  aria-controls="dashboard-view" aria-current="page">Mural</button>
+          <button class="topbar-link" type="button" data-screen="management-screen"
+                  aria-controls="management-screen">Gestão</button>
+          <button class="topbar-link" type="button" data-screen="panel-screen"
+                  aria-controls="panel-screen">Painel de salas</button>
+          <div class="connection" id="connection-status" role="status">
+            <span class="connection-dot"></span>
+            <span id="connection-label">Conectando...</span>
+          </div>
+        </nav>
+      </header>
+
+      <main id="dashboard-view">
+        <section id="dashboard-screen" aria-label="Mural de ensalamento">
+          <section class="welcome">
+            <div>
+              <p class="eyebrow">INFORMAÇÃO ACADÊMICA</p>
+              <h1>Grade de aulas</h1>
+              <p class="welcome-copy">Consulte aulas e acompanhe alterações da unidade em tempo real.</p>
+            </div>
+          </section>
+
+          <section id="notice-region" class="notice-region" aria-live="polite"></section>
+
+          <section class="summary-grid" aria-label="Resumo da grade">
+            <article class="summary-card">
+              <span class="summary-label">Aulas no período</span>
+              <strong id="lesson-count">—</strong>
+            </article>
+            <article class="summary-card">
+              <span class="summary-label">Turmas na grade</span>
+              <strong id="class-count">—</strong>
+            </article>
+            <article class="summary-card">
+              <span class="summary-label">Próxima aula</span>
+              <strong id="next-lesson">—</strong>
+            </article>
+            <article id="pending-summary-card" class="summary-card">
+              <span class="summary-label">Pendências</span>
+              <strong id="pending-total">—</strong>
+            </article>
+          </section>
+
+          <section class="panel class-registration-launch" aria-labelledby="class-registration-launch-title">
+            <div>
+              <p class="eyebrow">CADASTRO</p>
+              <h2 id="class-registration-launch-title">Nova turma</h2>
+              <p class="welcome-copy">Cadastre curso, turno, quantidade de alunos e período.</p>
+            </div>
+            <button id="open-class-registration" class="button button-primary" type="button"
+                    aria-controls="class-registration-screen">
+              Cadastrar nova turma
+            </button>
+          </section>
+
+          <section id="pending-panel" class="panel pending-panel" aria-labelledby="pending-title" hidden>
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">ATENÇÃO</p>
+                <h2 id="pending-title">Pendências</h2>
+              </div>
+              <span id="pending-pill" class="pending-pill"></span>
+            </div>
+            <ul id="pending-list" class="pending-list"></ul>
+          </section>
+
+          <section class="content-grid">
+            <div class="panel schedule-panel">
+              <div class="panel-heading">
+                <div>
+                  <p class="eyebrow">CONSULTA</p>
+                  <h2>Programação</h2>
+                </div>
+                <button id="refresh-button" class="button button-outline" type="button">Atualizar</button>
+              </div>
+
+              <form id="generation-form" class="generation-form">
+                <label for="generation-class">Gerar grade para turma</label>
+                <select id="generation-class" required>
+                  <option value="">Carregando turmas...</option>
+                </select>
+                <button id="generate-button" class="button button-primary" type="submit">Gerar grade</button>
+                <span id="generation-result" class="generation-result" role="status"></span>
+              </form>
+
+              <form id="filters-form" class="filters">
+                <label>
+                  De
+                  <input id="date-from" type="date" required />
+                </label>
+                <label>
+                  Até
+                  <input id="date-to" type="date" required />
+                </label>
+                <label>
+                  Turno
+                  <select id="shift-filter">
+                    <option value="">Todos</option>
+                  </select>
+                </label>
+                <label>
+                  Buscar
+                  <input id="search-filter" type="search" placeholder="Turma, UC, docente ou sala" />
+                </label>
+                <button class="button button-primary filter-button" type="submit">Filtrar</button>
+              </form>
+
+              <div id="load-error" class="load-error" role="alert" hidden></div>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Data / horário</th>
+                      <th>Turma / UC</th>
+                      <th>Docente</th>
+                      <th>Ambiente</th>
+                      <th>Turno</th>
+                      <th>Ações</th>
+                    </tr>
+                  </thead>
+                  <tbody id="schedule-body">
+                    <tr><td class="empty-state" colspan="6">Carregando a programação...</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <aside class="panel notices-panel">
+              <div class="panel-heading">
+                <div>
+                  <p class="eyebrow">AO VIVO</p>
+                  <h2>Avisos</h2>
+                </div>
+                <span class="live-pill">LIVE</span>
+              </div>
+              <div id="notices-list" class="notices-list">
+                <p class="muted-copy">Carregando avisos...</p>
+              </div>
+            </aside>
+          </section>
+        </section>
+
+        <section id="class-registration-screen" class="class-registration-screen" aria-labelledby="class-registration-title" hidden>
+          <div class="registration-heading">
+            <div>
+              <p class="eyebrow">CADASTRO DE TURMA</p>
+              <h1 id="class-registration-title">Informações da turma</h1>
+              <p class="welcome-copy">O código da turma será gerado automaticamente após o cadastro.</p>
+            </div>
+            <button id="cancel-class-registration" class="button button-outline" type="button">Voltar ao mural</button>
+          </div>
+
+          <form id="class-form" class="panel class-form">
+            <label for="class-course">
+              Curso
+              <select id="class-course" name="cursoId" required>
+                <option value="">Carregando cursos...</option>
+              </select>
+            </label>
+            <label for="class-shift">
+              Turno
+              <select id="class-shift" name="turno" required>
+                <option value="">Carregando turnos...</option>
+              </select>
+            </label>
+            <label for="class-students">
+              Quantidade de alunos
+              <input id="class-students" name="qtdAlunos" type="number" min="1" step="1" required />
+            </label>
+            <label for="class-start">
+              Início
+              <input id="class-start" name="inicio" type="date" required />
+            </label>
+            <label for="class-end">
+              Fim
+              <input id="class-end" name="fim" type="date" required />
+            </label>
+            <div class="registration-actions">
+              <button id="class-submit-button" class="button button-primary" type="submit">Salvar turma</button>
+            </div>
+            <p id="class-form-result" class="class-form-result" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+
+        <dialog id="allocation-dialog" class="allocation-dialog" aria-labelledby="allocation-dialog-title">
+          <div class="dialog-heading">
+            <div>
+              <p class="eyebrow">GESTÃO DA PROGRAMAÇÃO</p>
+              <h2 id="allocation-dialog-title"></h2>
+            </div>
+            <button id="close-allocation-dialog" class="button button-outline" type="button">Fechar</button>
+          </div>
+          <p id="allocation-dialog-details" class="dialog-details"></p>
+
+          <form id="reschedule-form" class="dialog-form" hidden>
+            <label for="reschedule-date">
+              Nova data
+              <input id="reschedule-date" type="date" required />
+            </label>
+            <label for="reschedule-slot">
+              Novo horário
+              <select id="reschedule-slot" required>
+                <option value="">Selecione um horário</option>
+              </select>
+            </label>
+            <label for="reschedule-environment">
+              Ambiente
+              <select id="reschedule-environment">
+                <option value="">Manter ambiente atual</option>
+              </select>
+            </label>
+            <button id="reschedule-submit" class="button button-primary" type="submit">Salvar reagendamento</button>
+          </form>
+
+          <form id="substitution-form" class="dialog-form" hidden>
+            <label for="substitute-teacher">
+              Novo docente
+              <select id="substitute-teacher" required>
+                <option value="">Selecione um docente</option>
+              </select>
+            </label>
+            <button id="substitution-submit" class="button button-primary" type="submit">Salvar substituição</button>
+          </form>
+
+          <p id="allocation-action-result" class="allocation-action-result" role="status" aria-live="polite" hidden></p>
+        </dialog>
+      </main>
+
+      <footer id="dashboard-footer">
+        <span>Mural digital da unidade</span>
+        <span id="last-updated">Aguardando dados</span>
+      </footer>
+
+      <section id="management-screen" class="management-page" aria-labelledby="page-title" hidden>
+        <div class="management-content">
+          <section class="page-heading" aria-labelledby="page-title">
+            <p class="eyebrow">ADMINISTRAÇÃO</p>
+            <h1 id="page-title">Gestão de cadastros</h1>
+            <p>Cadastre e atualize os dados usados para organizar o ensalamento.</p>
+          </section>
+
+          <p id="page-status" class="page-status" role="status" aria-live="polite">Carregando dados da API…</p>
+          <nav id="section-nav" class="section-nav" aria-label="Ir para cadastro"></nav>
+          <div id="management-sections" class="management-sections"></div>
+        </div>
+
+        <footer>
+          <span>Os dados são salvos diretamente no servidor.</span>
+        </footer>
+      </section>
+
+      <section id="panel-screen" class="panel-page" aria-label="Painel de salas" hidden>
+        <div class="tv">
+          <header class="tv-header">
+            <div class="tv-brand">
+              <span class="tv-mark">S</span>
+              <div>
+                <h1 id="tv-title">Painel de salas</h1>
+                <p id="tv-subtitle">Carregando...</p>
+              </div>
+            </div>
+            <div class="tv-clock">
+              <time id="tv-time">--:--</time>
+              <span id="tv-date"></span>
+            </div>
+          </header>
+
+          <div class="tv-main">
+            <div id="tv-grid" class="tv-grid" aria-live="polite"></div>
+            <p id="tv-empty" class="tv-empty" role="status" hidden>Nenhuma aula programada para hoje.</p>
+          </div>
+
+          <footer class="tv-footer">
+            <div class="tv-notice">
+              <span class="tv-notice-label">Aviso</span>
+              <p id="tv-notice-text">Sem avisos no momento.</p>
+            </div>
+            <div class="tv-meta">
+              <span id="tv-page"></span>
+              <span id="tv-status" data-state="connecting" role="status">Conectando...</span>
+            </div>
+          </footer>
+        </div>
+      </section>
+    </div>
+    <script src="./node_modules/@microsoft/signalr/dist/browser/signalr.min.js"></script>
+    <script src="./src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SistemaEnsalamento/SistemaEnsalamento.csproj" />
+  <Project Path="SistemaEnsalamento.Tests/SistemaEnsalamento.Tests.csproj" />
+</Solution>

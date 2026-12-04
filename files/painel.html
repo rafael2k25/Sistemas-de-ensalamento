@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1a2b" />
+    <title>Painel de salas</title>
+    <link rel="stylesheet" href="./src/painel.css" />
+  </head>
+  <body>
+    <div class="tv">
+      <header class="tv-header">
+        <div class="tv-brand">
+          <span class="tv-mark">S</span>
+          <div>
+            <h1 id="tv-title">Painel de salas</h1>
+            <p id="tv-subtitle">Carregando...</p>
+          </div>
+        </div>
+        <div class="tv-clock">
+          <time id="tv-time">--:--</time>
+          <span id="tv-date"></span>
+        </div>
+      </header>
+
+      <main class="tv-main">
+        <div id="tv-grid" class="tv-grid" aria-live="polite"></div>
+        <p id="tv-empty" class="tv-empty" hidden>Nenhuma aula programada para hoje.</p>
+      </main>
+
+      <footer class="tv-footer">
+        <div class="tv-notice">
+          <span class="tv-notice-label">Aviso</span>
+          <p id="tv-notice-text">Sem avisos no momento.</p>
+        </div>
+        <div class="tv-meta">
+          <span id="tv-page"></span>
+          <span id="tv-status" data-state="connecting">Conectando...</span>
+        </div>
+      </footer>
+    </div>
+    <script src="./node_modules/@microsoft/signalr/dist/browser/signalr.min.js"></script>
+    <script src="./src/painel.js"></script>
+  </body>
+</html>
