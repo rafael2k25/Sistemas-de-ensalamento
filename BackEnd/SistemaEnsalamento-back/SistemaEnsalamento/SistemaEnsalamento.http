@@ -1,0 +1,12 @@
+@SistemaEnsalamento_HostAddress = http://localhost:5143
+
+GET {{SistemaEnsalamento_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+### Distribui carga pendente entre todas as turmas ativas
+POST {{SistemaEnsalamento_HostAddress}}/api/alocacoes/auto-alocar
+Accept: application/json
+
+###
