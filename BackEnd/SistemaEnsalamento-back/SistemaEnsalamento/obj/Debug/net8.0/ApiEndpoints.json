@@ -549,6 +549,120 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "SistemaEnsalamento.Controllers.AmbientesController",
+    "Method": "PostAmbiente",
+    "RelativePath": "api/cadastros/ambientes",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ambiente",
+        "Type": "SistemaEnsalamento.Models.Ambiente",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SistemaEnsalamento.Models.Ambiente",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SistemaEnsalamento.Controllers.DocentesController",
+    "Method": "PostDocente",
+    "RelativePath": "api/cadastros/docentes",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "docente",
+        "Type": "SistemaEnsalamento.Models.Docente",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SistemaEnsalamento.Models.Docente",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SistemaEnsalamento.Controllers.MuralController",
+    "Method": "GetResumo",
+    "RelativePath": "api/cadastros/resumo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SistemaEnsalamento.Controllers.TurmasController",
+    "Method": "PostTurma",
+    "RelativePath": "api/cadastros/turmas",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "turma",
+        "Type": "SistemaEnsalamento.Models.Turma",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SistemaEnsalamento.Models.Turma",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SistemaEnsalamento.Controllers.UcsController",
+    "Method": "PostUc",
+    "RelativePath": "api/cadastros/ucs",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "uc",
+        "Type": "SistemaEnsalamento.Models.Uc",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SistemaEnsalamento.Models.Uc",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
     "ContainingType": "SistemaEnsalamento.Controllers.CursosController",
     "Method": "GetCursos",
     "RelativePath": "api/cursos",
@@ -871,6 +985,48 @@
         "Name": "id",
         "Type": "System.Guid",
         "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SistemaEnsalamento.Controllers.MuralController",
+    "Method": "GetGrade",
+    "RelativePath": "api/ensalamento/grade",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SistemaEnsalamento.Controllers.MuralController",
+    "Method": "Resolver",
+    "RelativePath": "api/ensalamento/resolver",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "SistemaEnsalamento.Controllers.ResolverGradeRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SistemaEnsalamento.Controllers.MuralController",
+    "Method": "GetSubstitutos",
+    "RelativePath": "api/ensalamento/substitutos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "alocacaoId",
+        "Type": "System.Guid",
+        "IsRequired": false
       }
     ],
     "ReturnTypes": []

@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const API_BASE = '/api';
+  const API_BASE = 'http://localhost:5143/api';
   const POLLING_INTERVAL_MS = 15000;
   const TV_PAGE_SIZE = 6;
   const TV_ROTATE_MS = 10000;
@@ -182,7 +182,7 @@
     }
 
     const hub = new signalR.HubConnectionBuilder()
-      .withUrl('/hubs/mural')
+      .withUrl('http://localhost:5143/hubs/mural')
       .withAutomaticReconnect()
       .build();
 

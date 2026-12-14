@@ -21,13 +21,17 @@
         "dependencies": {
           "Microsoft.Bcl.AsyncInterfaces": "6.0.0",
           "System.ClientModel": "1.0.0",
-          "System.Memory.Data": "1.0.2"
+          "System.Diagnostics.DiagnosticSource": "6.0.1",
+          "System.Memory.Data": "1.0.2",
+          "System.Numerics.Vectors": "4.5.0",
+          "System.Text.Encodings.Web": "4.7.2",
+          "System.Text.Json": "4.7.2",
+          "System.Threading.Tasks.Extensions": "4.5.4"
         },
         "runtime": {
           "lib/net6.0/Azure.Core.dll": {
             "assemblyVersion": "1.41.0.0",
-            "fileVersion": "1.4100.24.36109",
-            "localPath": "Azure.Core.dll"
+            "fileVersion": "1.4100.24.36109"
           }
         }
       },
@@ -36,13 +40,15 @@
           "Azure.Core": "1.41.0",
           "Microsoft.Identity.Client": "4.76.0",
           "Microsoft.Identity.Client.Extensions.Msal": "4.65.0",
-          "System.Security.Cryptography.ProtectedData": "6.0.0"
+          "System.Memory": "4.5.4",
+          "System.Security.Cryptography.ProtectedData": "6.0.0",
+          "System.Text.Json": "4.7.2",
+          "System.Threading.Tasks.Extensions": "4.5.4"
         },
         "runtime": {
           "lib/netstandard2.0/Azure.Identity.dll": {
             "assemblyVersion": "1.12.1.0",
-            "fileVersion": "1.1200.124.47602",
-            "localPath": "Azure.Identity.dll"
+            "fileVersion": "1.1200.124.47602"
           }
         }
       },
@@ -58,8 +64,7 @@
         "runtime": {
           "lib/net8.0/Google.OrTools.dll": {
             "assemblyVersion": "9.15.6755.0",
-            "fileVersion": "9.15.6755.0",
-            "localPath": "Google.OrTools.dll"
+            "fileVersion": "9.15.6755.0"
           }
         }
       },
@@ -68,602 +73,502 @@
           "runtimes/linux-arm64/native/google-ortools-native.so": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/google-ortools-native.so"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libCbc.so.2": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libCbc.so.2"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libCbcSolver.so.2": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libCbcSolver.so.2"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libCgl.so.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libCgl.so.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libClp.so.1": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libClp.so.1"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libClpSolver.so.1": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libClpSolver.so.1"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libCoinUtils.so.2": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libCoinUtils.so.2"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libOsi.so.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libOsi.so.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libOsiCbc.so.2": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libOsiCbc.so.2"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libOsiClp.so.1": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libOsiClp.so.1"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_base.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_base.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_city.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_city.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_civil_time.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_civil_time.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_cord.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_cord.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_cord_internal.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_cord_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_cordz_functions.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_cordz_functions.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_cordz_handle.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_cordz_handle.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_cordz_info.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_cordz_info.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_crc32c.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_crc32c.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_crc_cord_state.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_crc_cord_state.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_crc_cpu_detect.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_crc_cpu_detect.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_crc_internal.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_crc_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_debugging_internal.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_debugging_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_decode_rust_punycode.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_decode_rust_punycode.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_demangle_internal.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_demangle_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_demangle_rust.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_demangle_rust.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_die_if_null.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_die_if_null.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_examine_stack.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_examine_stack.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_exponential_biased.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_exponential_biased.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_flags_commandlineflag.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_flags_commandlineflag.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_flags_commandlineflag_internal.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_flags_commandlineflag_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_flags_config.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_flags_config.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_flags_internal.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_flags_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_flags_marshalling.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_flags_marshalling.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_flags_parse.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_flags_parse.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_flags_private_handle_accessor.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_flags_private_handle_accessor.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_flags_program_name.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_flags_program_name.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_flags_reflection.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_flags_reflection.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_flags_usage.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_flags_usage.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_flags_usage_internal.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_flags_usage_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_graphcycles_internal.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_graphcycles_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_hash.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_hash.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_hashtablez_sampler.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_hashtablez_sampler.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_int128.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_int128.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_kernel_timeout_internal.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_kernel_timeout_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_leak_check.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_leak_check.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_log_entry.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_log_entry.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_log_flags.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_log_flags.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_log_globals.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_log_globals.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_log_initialize.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_log_initialize.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_log_internal_check_op.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_log_internal_check_op.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_log_internal_conditions.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_log_internal_conditions.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_log_internal_fnmatch.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_log_internal_fnmatch.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_log_internal_format.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_log_internal_format.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_log_internal_globals.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_log_internal_globals.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_log_internal_log_sink_set.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_log_internal_log_sink_set.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_log_internal_message.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_log_internal_message.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_log_internal_nullguard.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_log_internal_nullguard.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_log_internal_proto.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_log_internal_proto.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_log_internal_structured_proto.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_log_internal_structured_proto.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_log_severity.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_log_severity.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_log_sink.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_log_sink.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_malloc_internal.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_malloc_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_random_distributions.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_random_distributions.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_random_internal_entropy_pool.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_random_internal_entropy_pool.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_random_internal_platform.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_random_internal_platform.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_random_internal_randen.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_random_internal_randen.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_random_internal_randen_hwaes.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_random_internal_randen_hwaes.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_random_internal_randen_hwaes_impl.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_random_internal_randen_hwaes_impl.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_random_internal_randen_slow.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_random_internal_randen_slow.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_random_internal_seed_material.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_random_internal_seed_material.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_random_seed_gen_exception.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_random_seed_gen_exception.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_random_seed_sequences.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_random_seed_sequences.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_raw_hash_set.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_raw_hash_set.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_raw_logging_internal.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_raw_logging_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_spinlock_wait.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_spinlock_wait.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_stacktrace.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_stacktrace.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_status.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_status.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_statusor.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_statusor.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_str_format_internal.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_str_format_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_strerror.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_strerror.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_string_view.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_string_view.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_strings.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_strings.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_strings_internal.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_strings_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_symbolize.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_symbolize.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_synchronization.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_synchronization.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_throw_delegate.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_throw_delegate.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_time.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_time.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_time_zone.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_time_zone.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_tracing_internal.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_tracing_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_utf8_for_code_point.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_utf8_for_code_point.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libabsl_vlog_config_internal.so.2508.0.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libabsl_vlog_config_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libbz2.so.1": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libbz2.so.1"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libhighs.so.1": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libhighs.so.1"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libortools.so.9": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libortools.so.9"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libprotobuf.so.33.1.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libprotobuf.so.33.1.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libre2.so.11": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libre2.so.11"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libscip.so.10.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libscip.so.10.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libutf8_validity.so.33.1.0": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libutf8_validity.so.33.1.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-arm64/native/libz.so.1": {
             "rid": "linux-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-arm64/native/libz.so.1"
+            "fileVersion": "0.0.0.0"
           }
         }
       },
@@ -672,602 +577,502 @@
           "runtimes/linux-x64/native/google-ortools-native.so": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/google-ortools-native.so"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libCbc.so.2": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libCbc.so.2"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libCbcSolver.so.2": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libCbcSolver.so.2"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libCgl.so.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libCgl.so.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libClp.so.1": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libClp.so.1"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libClpSolver.so.1": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libClpSolver.so.1"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libCoinUtils.so.2": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libCoinUtils.so.2"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libOsi.so.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libOsi.so.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libOsiCbc.so.2": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libOsiCbc.so.2"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libOsiClp.so.1": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libOsiClp.so.1"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_base.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_base.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_city.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_city.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_civil_time.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_civil_time.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_cord.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_cord.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_cord_internal.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_cord_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_cordz_functions.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_cordz_functions.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_cordz_handle.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_cordz_handle.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_cordz_info.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_cordz_info.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_crc32c.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_crc32c.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_crc_cord_state.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_crc_cord_state.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_crc_cpu_detect.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_crc_cpu_detect.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_crc_internal.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_crc_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_debugging_internal.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_debugging_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_decode_rust_punycode.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_decode_rust_punycode.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_demangle_internal.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_demangle_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_demangle_rust.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_demangle_rust.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_die_if_null.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_die_if_null.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_examine_stack.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_examine_stack.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_exponential_biased.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_exponential_biased.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_flags_commandlineflag.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_flags_commandlineflag.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_flags_commandlineflag_internal.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_flags_commandlineflag_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_flags_config.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_flags_config.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_flags_internal.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_flags_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_flags_marshalling.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_flags_marshalling.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_flags_parse.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_flags_parse.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_flags_private_handle_accessor.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_flags_private_handle_accessor.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_flags_program_name.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_flags_program_name.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_flags_reflection.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_flags_reflection.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_flags_usage.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_flags_usage.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_flags_usage_internal.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_flags_usage_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_graphcycles_internal.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_graphcycles_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_hash.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_hash.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_hashtablez_sampler.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_hashtablez_sampler.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_int128.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_int128.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_kernel_timeout_internal.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_kernel_timeout_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_leak_check.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_leak_check.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_log_entry.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_log_entry.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_log_flags.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_log_flags.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_log_globals.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_log_globals.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_log_initialize.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_log_initialize.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_log_internal_check_op.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_log_internal_check_op.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_log_internal_conditions.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_log_internal_conditions.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_log_internal_fnmatch.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_log_internal_fnmatch.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_log_internal_format.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_log_internal_format.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_log_internal_globals.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_log_internal_globals.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_log_internal_log_sink_set.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_log_internal_log_sink_set.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_log_internal_message.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_log_internal_message.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_log_internal_nullguard.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_log_internal_nullguard.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_log_internal_proto.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_log_internal_proto.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_log_internal_structured_proto.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_log_internal_structured_proto.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_log_severity.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_log_severity.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_log_sink.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_log_sink.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_malloc_internal.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_malloc_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_random_distributions.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_random_distributions.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_random_internal_entropy_pool.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_random_internal_entropy_pool.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_random_internal_platform.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_random_internal_platform.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_random_internal_randen.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_random_internal_randen.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_random_internal_randen_hwaes.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_random_internal_randen_hwaes.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_random_internal_randen_hwaes_impl.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_random_internal_randen_hwaes_impl.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_random_internal_randen_slow.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_random_internal_randen_slow.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_random_internal_seed_material.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_random_internal_seed_material.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_random_seed_gen_exception.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_random_seed_gen_exception.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_random_seed_sequences.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_random_seed_sequences.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_raw_hash_set.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_raw_hash_set.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_raw_logging_internal.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_raw_logging_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_spinlock_wait.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_spinlock_wait.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_stacktrace.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_stacktrace.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_status.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_status.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_statusor.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_statusor.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_str_format_internal.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_str_format_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_strerror.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_strerror.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_string_view.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_string_view.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_strings.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_strings.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_strings_internal.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_strings_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_symbolize.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_symbolize.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_synchronization.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_synchronization.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_throw_delegate.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_throw_delegate.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_time.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_time.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_time_zone.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_time_zone.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_tracing_internal.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_tracing_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_utf8_for_code_point.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_utf8_for_code_point.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libabsl_vlog_config_internal.so.2508.0.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libabsl_vlog_config_internal.so.2508.0.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libbz2.so.1": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libbz2.so.1"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libhighs.so.1": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libhighs.so.1"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libortools.so.9": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libortools.so.9"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libprotobuf.so.33.1.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libprotobuf.so.33.1.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libre2.so.11": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libre2.so.11"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libscip.so.10.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libscip.so.10.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libutf8_validity.so.33.1.0": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libutf8_validity.so.33.1.0"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/linux-x64/native/libz.so.1": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/linux-x64/native/libz.so.1"
+            "fileVersion": "0.0.0.0"
           }
         }
       },
@@ -1276,602 +1081,502 @@
           "runtimes/osx-arm64/native/google-ortools-native.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/google-ortools-native.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libCbc.2.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libCbc.2.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libCbcSolver.2.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libCbcSolver.2.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libCgl.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libCgl.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libClp.1.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libClp.1.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libClpSolver.1.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libClpSolver.1.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libCoinUtils.2.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libCoinUtils.2.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libOsi.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libOsi.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libOsiCbc.2.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libOsiCbc.2.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libOsiClp.1.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libOsiClp.1.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_base.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_base.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_city.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_city.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_civil_time.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_civil_time.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_cord.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_cord.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_cord_internal.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_cord_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_cordz_functions.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_cordz_functions.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_cordz_handle.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_cordz_handle.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_cordz_info.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_cordz_info.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_crc32c.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_crc32c.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_crc_cord_state.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_crc_cord_state.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_crc_cpu_detect.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_crc_cpu_detect.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_crc_internal.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_crc_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_debugging_internal.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_debugging_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_decode_rust_punycode.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_decode_rust_punycode.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_demangle_internal.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_demangle_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_demangle_rust.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_demangle_rust.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_die_if_null.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_die_if_null.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_examine_stack.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_examine_stack.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_exponential_biased.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_exponential_biased.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_flags_commandlineflag.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_flags_commandlineflag.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_flags_commandlineflag_internal.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_flags_commandlineflag_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_flags_config.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_flags_config.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_flags_internal.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_flags_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_flags_marshalling.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_flags_marshalling.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_flags_parse.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_flags_parse.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_flags_private_handle_accessor.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_flags_private_handle_accessor.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_flags_program_name.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_flags_program_name.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_flags_reflection.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_flags_reflection.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_flags_usage.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_flags_usage.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_flags_usage_internal.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_flags_usage_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_graphcycles_internal.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_graphcycles_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_hash.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_hash.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_hashtablez_sampler.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_hashtablez_sampler.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_int128.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_int128.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_kernel_timeout_internal.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_kernel_timeout_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_leak_check.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_leak_check.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_log_entry.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_log_entry.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_log_flags.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_log_flags.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_log_globals.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_log_globals.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_log_initialize.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_log_initialize.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_log_internal_check_op.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_log_internal_check_op.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_log_internal_conditions.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_log_internal_conditions.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_log_internal_fnmatch.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_log_internal_fnmatch.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_log_internal_format.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_log_internal_format.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_log_internal_globals.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_log_internal_globals.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_log_internal_log_sink_set.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_log_internal_log_sink_set.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_log_internal_message.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_log_internal_message.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_log_internal_nullguard.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_log_internal_nullguard.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_log_internal_proto.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_log_internal_proto.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_log_internal_structured_proto.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_log_internal_structured_proto.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_log_severity.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_log_severity.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_log_sink.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_log_sink.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_malloc_internal.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_malloc_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_random_distributions.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_random_distributions.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_random_internal_entropy_pool.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_random_internal_entropy_pool.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_random_internal_platform.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_random_internal_platform.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_random_internal_randen.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_random_internal_randen.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_random_internal_randen_hwaes.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_random_internal_randen_hwaes.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_random_internal_randen_hwaes_impl.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_random_internal_randen_hwaes_impl.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_random_internal_randen_slow.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_random_internal_randen_slow.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_random_internal_seed_material.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_random_internal_seed_material.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_random_seed_gen_exception.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_random_seed_gen_exception.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_random_seed_sequences.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_random_seed_sequences.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_raw_hash_set.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_raw_hash_set.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_raw_logging_internal.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_raw_logging_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_spinlock_wait.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_spinlock_wait.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_stacktrace.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_stacktrace.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_status.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_status.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_statusor.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_statusor.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_str_format_internal.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_str_format_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_strerror.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_strerror.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_string_view.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_string_view.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_strings.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_strings.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_strings_internal.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_strings_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_symbolize.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_symbolize.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_synchronization.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_synchronization.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_throw_delegate.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_throw_delegate.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_time.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_time.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_time_zone.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_time_zone.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_tracing_internal.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_tracing_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_utf8_for_code_point.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_utf8_for_code_point.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libabsl_vlog_config_internal.2508.0.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libabsl_vlog_config_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libbz2.1.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libbz2.1.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libhighs.1.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libhighs.1.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libortools.9.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libortools.9.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libprotobuf.33.1.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libprotobuf.33.1.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libre2.11.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libre2.11.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libscip.10.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libscip.10.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libutf8_validity.33.1.0.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libutf8_validity.33.1.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-arm64/native/libz.1.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-arm64/native/libz.1.dylib"
+            "fileVersion": "0.0.0.0"
           }
         }
       },
@@ -1880,602 +1585,502 @@
           "runtimes/osx-x64/native/google-ortools-native.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/google-ortools-native.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libCbc.2.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libCbc.2.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libCbcSolver.2.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libCbcSolver.2.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libCgl.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libCgl.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libClp.1.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libClp.1.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libClpSolver.1.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libClpSolver.1.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libCoinUtils.2.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libCoinUtils.2.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libOsi.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libOsi.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libOsiCbc.2.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libOsiCbc.2.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libOsiClp.1.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libOsiClp.1.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_base.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_base.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_city.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_city.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_civil_time.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_civil_time.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_cord.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_cord.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_cord_internal.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_cord_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_cordz_functions.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_cordz_functions.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_cordz_handle.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_cordz_handle.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_cordz_info.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_cordz_info.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_crc32c.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_crc32c.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_crc_cord_state.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_crc_cord_state.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_crc_cpu_detect.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_crc_cpu_detect.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_crc_internal.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_crc_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_debugging_internal.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_debugging_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_decode_rust_punycode.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_decode_rust_punycode.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_demangle_internal.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_demangle_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_demangle_rust.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_demangle_rust.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_die_if_null.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_die_if_null.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_examine_stack.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_examine_stack.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_exponential_biased.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_exponential_biased.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_flags_commandlineflag.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_flags_commandlineflag.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_flags_commandlineflag_internal.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_flags_commandlineflag_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_flags_config.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_flags_config.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_flags_internal.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_flags_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_flags_marshalling.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_flags_marshalling.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_flags_parse.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_flags_parse.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_flags_private_handle_accessor.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_flags_private_handle_accessor.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_flags_program_name.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_flags_program_name.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_flags_reflection.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_flags_reflection.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_flags_usage.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_flags_usage.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_flags_usage_internal.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_flags_usage_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_graphcycles_internal.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_graphcycles_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_hash.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_hash.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_hashtablez_sampler.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_hashtablez_sampler.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_int128.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_int128.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_kernel_timeout_internal.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_kernel_timeout_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_leak_check.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_leak_check.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_log_entry.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_log_entry.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_log_flags.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_log_flags.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_log_globals.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_log_globals.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_log_initialize.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_log_initialize.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_log_internal_check_op.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_log_internal_check_op.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_log_internal_conditions.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_log_internal_conditions.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_log_internal_fnmatch.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_log_internal_fnmatch.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_log_internal_format.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_log_internal_format.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_log_internal_globals.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_log_internal_globals.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_log_internal_log_sink_set.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_log_internal_log_sink_set.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_log_internal_message.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_log_internal_message.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_log_internal_nullguard.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_log_internal_nullguard.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_log_internal_proto.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_log_internal_proto.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_log_internal_structured_proto.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_log_internal_structured_proto.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_log_severity.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_log_severity.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_log_sink.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_log_sink.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_malloc_internal.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_malloc_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_random_distributions.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_random_distributions.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_random_internal_entropy_pool.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_random_internal_entropy_pool.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_random_internal_platform.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_random_internal_platform.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_random_internal_randen.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_random_internal_randen.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_random_internal_randen_hwaes.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_random_internal_randen_hwaes.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_random_internal_randen_hwaes_impl.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_random_internal_randen_hwaes_impl.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_random_internal_randen_slow.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_random_internal_randen_slow.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_random_internal_seed_material.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_random_internal_seed_material.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_random_seed_gen_exception.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_random_seed_gen_exception.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_random_seed_sequences.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_random_seed_sequences.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_raw_hash_set.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_raw_hash_set.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_raw_logging_internal.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_raw_logging_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_spinlock_wait.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_spinlock_wait.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_stacktrace.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_stacktrace.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_status.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_status.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_statusor.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_statusor.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_str_format_internal.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_str_format_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_strerror.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_strerror.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_string_view.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_string_view.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_strings.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_strings.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_strings_internal.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_strings_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_symbolize.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_symbolize.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_synchronization.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_synchronization.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_throw_delegate.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_throw_delegate.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_time.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_time.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_time_zone.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_time_zone.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_tracing_internal.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_tracing_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_utf8_for_code_point.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_utf8_for_code_point.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libabsl_vlog_config_internal.2508.0.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libabsl_vlog_config_internal.2508.0.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libbz2.1.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libbz2.1.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libhighs.1.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libhighs.1.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libortools.9.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libortools.9.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libprotobuf.33.1.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libprotobuf.33.1.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libre2.11.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libre2.11.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libscip.10.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libscip.10.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libutf8_validity.33.1.0.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libutf8_validity.33.1.0.dylib"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/osx-x64/native/libz.1.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/osx-x64/native/libz.1.dylib"
+            "fileVersion": "0.0.0.0"
           }
         }
       },
@@ -2484,62 +2089,52 @@
           "runtimes/win-x64/native/abseil_dll.dll": {
             "rid": "win-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/win-x64/native/abseil_dll.dll"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/win-x64/native/bz2.dll": {
             "rid": "win-x64",
             "assetType": "native",
-            "fileVersion": "1.1.0.0",
-            "localPath": "runtimes/win-x64/native/bz2.dll"
+            "fileVersion": "1.1.0.0"
           },
           "runtimes/win-x64/native/google-ortools-native.dll": {
             "rid": "win-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/win-x64/native/google-ortools-native.dll"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/win-x64/native/highs.dll": {
             "rid": "win-x64",
             "assetType": "native",
-            "fileVersion": "1.12.0.0",
-            "localPath": "runtimes/win-x64/native/highs.dll"
+            "fileVersion": "1.12.0.0"
           },
           "runtimes/win-x64/native/libprotobuf.dll": {
             "rid": "win-x64",
             "assetType": "native",
-            "fileVersion": "33.1.0.0",
-            "localPath": "runtimes/win-x64/native/libprotobuf.dll"
+            "fileVersion": "33.1.0.0"
           },
           "runtimes/win-x64/native/libscip.dll": {
             "rid": "win-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/win-x64/native/libscip.dll"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/win-x64/native/libutf8_validity.dll": {
             "rid": "win-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/win-x64/native/libutf8_validity.dll"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/win-x64/native/ortools.dll": {
             "rid": "win-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/win-x64/native/ortools.dll"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/win-x64/native/re2.dll": {
             "rid": "win-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0",
-            "localPath": "runtimes/win-x64/native/re2.dll"
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/win-x64/native/zlib1.dll": {
             "rid": "win-x64",
             "assetType": "native",
-            "fileVersion": "1.3.1.0",
-            "localPath": "runtimes/win-x64/native/zlib1.dll"
+            "fileVersion": "1.3.1.0"
           }
         }
       },
@@ -2547,8 +2142,7 @@
         "runtime": {
           "lib/net5.0/Google.Protobuf.dll": {
             "assemblyVersion": "3.33.1.0",
-            "fileVersion": "3.33.1.0",
-            "localPath": "Google.Protobuf.dll"
+            "fileVersion": "3.33.1.0"
           }
         }
       },
@@ -2556,8 +2150,7 @@
         "runtime": {
           "lib/net6.0/Humanizer.dll": {
             "assemblyVersion": "2.14.0.0",
-            "fileVersion": "2.14.1.48190",
-            "localPath": "Humanizer.dll"
+            "fileVersion": "2.14.1.48190"
           }
         }
       },
@@ -2565,71 +2158,64 @@
         "runtime": {
           "lib/netstandard2.1/Microsoft.Bcl.AsyncInterfaces.dll": {
             "assemblyVersion": "6.0.0.0",
-            "fileVersion": "6.0.21.52210",
-            "localPath": "Microsoft.Bcl.AsyncInterfaces.dll"
+            "fileVersion": "6.0.21.52210"
           }
         }
       },
+      "Microsoft.CodeAnalysis.Analyzers/3.3.3": {},
       "Microsoft.CodeAnalysis.Common/4.5.0": {
+        "dependencies": {
+          "Microsoft.CodeAnalysis.Analyzers": "3.3.3",
+          "System.Collections.Immutable": "6.0.0",
+          "System.Reflection.Metadata": "6.0.1",
+          "System.Runtime.CompilerServices.Unsafe": "6.0.0",
+          "System.Text.Encoding.CodePages": "6.0.0"
+        },
         "runtime": {
           "lib/netcoreapp3.1/Microsoft.CodeAnalysis.dll": {
             "assemblyVersion": "4.5.0.0",
-            "fileVersion": "4.500.23.10905",
-            "localPath": "Microsoft.CodeAnalysis.dll"
+            "fileVersion": "4.500.23.10905"
           }
         },
         "resources": {
           "lib/netcoreapp3.1/cs/Microsoft.CodeAnalysis.resources.dll": {
-            "locale": "cs",
-            "localPath": "cs/Microsoft.CodeAnalysis.resources.dll"
+            "locale": "cs"
           },
           "lib/netcoreapp3.1/de/Microsoft.CodeAnalysis.resources.dll": {
-            "locale": "de",
-            "localPath": "de/Microsoft.CodeAnalysis.resources.dll"
+            "locale": "de"
           },
           "lib/netcoreapp3.1/es/Microsoft.CodeAnalysis.resources.dll": {
-            "locale": "es",
-            "localPath": "es/Microsoft.CodeAnalysis.resources.dll"
+            "locale": "es"
           },
           "lib/netcoreapp3.1/fr/Microsoft.CodeAnalysis.resources.dll": {
-            "locale": "fr",
-            "localPath": "fr/Microsoft.CodeAnalysis.resources.dll"
+            "locale": "fr"
           },
           "lib/netcoreapp3.1/it/Microsoft.CodeAnalysis.resources.dll": {
-            "locale": "it",
-            "localPath": "it/Microsoft.CodeAnalysis.resources.dll"
+            "locale": "it"
           },
           "lib/netcoreapp3.1/ja/Microsoft.CodeAnalysis.resources.dll": {
-            "locale": "ja",
-            "localPath": "ja/Microsoft.CodeAnalysis.resources.dll"
+            "locale": "ja"
           },
           "lib/netcoreapp3.1/ko/Microsoft.CodeAnalysis.resources.dll": {
-            "locale": "ko",
-            "localPath": "ko/Microsoft.CodeAnalysis.resources.dll"
+            "locale": "ko"
           },
           "lib/netcoreapp3.1/pl/Microsoft.CodeAnalysis.resources.dll": {
-            "locale": "pl",
-            "localPath": "pl/Microsoft.CodeAnalysis.resources.dll"
+            "locale": "pl"
           },
           "lib/netcoreapp3.1/pt-BR/Microsoft.CodeAnalysis.resources.dll": {
-            "locale": "pt-BR",
-            "localPath": "pt-BR/Microsoft.CodeAnalysis.resources.dll"
+            "locale": "pt-BR"
           },
           "lib/netcoreapp3.1/ru/Microsoft.CodeAnalysis.resources.dll": {
-            "locale": "ru",
-            "localPath": "ru/Microsoft.CodeAnalysis.resources.dll"
+            "locale": "ru"
           },
           "lib/netcoreapp3.1/tr/Microsoft.CodeAnalysis.resources.dll": {
-            "locale": "tr",
-            "localPath": "tr/Microsoft.CodeAnalysis.resources.dll"
+            "locale": "tr"
           },
           "lib/netcoreapp3.1/zh-Hans/Microsoft.CodeAnalysis.resources.dll": {
-            "locale": "zh-Hans",
-            "localPath": "zh-Hans/Microsoft.CodeAnalysis.resources.dll"
+            "locale": "zh-Hans"
           },
           "lib/netcoreapp3.1/zh-Hant/Microsoft.CodeAnalysis.resources.dll": {
-            "locale": "zh-Hant",
-            "localPath": "zh-Hant/Microsoft.CodeAnalysis.resources.dll"
+            "locale": "zh-Hant"
           }
         }
       },
@@ -2640,62 +2226,48 @@
         "runtime": {
           "lib/netcoreapp3.1/Microsoft.CodeAnalysis.CSharp.dll": {
             "assemblyVersion": "4.5.0.0",
-            "fileVersion": "4.500.23.10905",
-            "localPath": "Microsoft.CodeAnalysis.CSharp.dll"
+            "fileVersion": "4.500.23.10905"
           }
         },
         "resources": {
           "lib/netcoreapp3.1/cs/Microsoft.CodeAnalysis.CSharp.resources.dll": {
-            "locale": "cs",
-            "localPath": "cs/Microsoft.CodeAnalysis.CSharp.resources.dll"
+            "locale": "cs"
           },
           "lib/netcoreapp3.1/de/Microsoft.CodeAnalysis.CSharp.resources.dll": {
-            "locale": "de",
-            "localPath": "de/Microsoft.CodeAnalysis.CSharp.resources.dll"
+            "locale": "de"
           },
           "lib/netcoreapp3.1/es/Microsoft.CodeAnalysis.CSharp.resources.dll": {
-            "locale": "es",
-            "localPath": "es/Microsoft.CodeAnalysis.CSharp.resources.dll"
+            "locale": "es"
           },
           "lib/netcoreapp3.1/fr/Microsoft.CodeAnalysis.CSharp.resources.dll": {
-            "locale": "fr",
-            "localPath": "fr/Microsoft.CodeAnalysis.CSharp.resources.dll"
+            "locale": "fr"
           },
           "lib/netcoreapp3.1/it/Microsoft.CodeAnalysis.CSharp.resources.dll": {
-            "locale": "it",
-            "localPath": "it/Microsoft.CodeAnalysis.CSharp.resources.dll"
+            "locale": "it"
           },
           "lib/netcoreapp3.1/ja/Microsoft.CodeAnalysis.CSharp.resources.dll": {
-            "locale": "ja",
-            "localPath": "ja/Microsoft.CodeAnalysis.CSharp.resources.dll"
+            "locale": "ja"
           },
           "lib/netcoreapp3.1/ko/Microsoft.CodeAnalysis.CSharp.resources.dll": {
-            "locale": "ko",
-            "localPath": "ko/Microsoft.CodeAnalysis.CSharp.resources.dll"
+            "locale": "ko"
           },
           "lib/netcoreapp3.1/pl/Microsoft.CodeAnalysis.CSharp.resources.dll": {
-            "locale": "pl",
-            "localPath": "pl/Microsoft.CodeAnalysis.CSharp.resources.dll"
+            "locale": "pl"
           },
           "lib/netcoreapp3.1/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll": {
-            "locale": "pt-BR",
-            "localPath": "pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll"
+            "locale": "pt-BR"
           },
           "lib/netcoreapp3.1/ru/Microsoft.CodeAnalysis.CSharp.resources.dll": {
-            "locale": "ru",
-            "localPath": "ru/Microsoft.CodeAnalysis.CSharp.resources.dll"
+            "locale": "ru"
           },
           "lib/netcoreapp3.1/tr/Microsoft.CodeAnalysis.CSharp.resources.dll": {
-            "locale": "tr",
-            "localPath": "tr/Microsoft.CodeAnalysis.CSharp.resources.dll"
+            "locale": "tr"
           },
           "lib/netcoreapp3.1/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll": {
-            "locale": "zh-Hans",
-            "localPath": "zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll"
+            "locale": "zh-Hans"
           },
           "lib/netcoreapp3.1/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll": {
-            "locale": "zh-Hant",
-            "localPath": "zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll"
+            "locale": "zh-Hant"
           }
         }
       },
@@ -2709,62 +2281,48 @@
         "runtime": {
           "lib/netcoreapp3.1/Microsoft.CodeAnalysis.CSharp.Workspaces.dll": {
             "assemblyVersion": "4.5.0.0",
-            "fileVersion": "4.500.23.10905",
-            "localPath": "Microsoft.CodeAnalysis.CSharp.Workspaces.dll"
+            "fileVersion": "4.500.23.10905"
           }
         },
         "resources": {
           "lib/netcoreapp3.1/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "cs",
-            "localPath": "cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll"
+            "locale": "cs"
           },
           "lib/netcoreapp3.1/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "de",
-            "localPath": "de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll"
+            "locale": "de"
           },
           "lib/netcoreapp3.1/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "es",
-            "localPath": "es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll"
+            "locale": "es"
           },
           "lib/netcoreapp3.1/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "fr",
-            "localPath": "fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll"
+            "locale": "fr"
           },
           "lib/netcoreapp3.1/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "it",
-            "localPath": "it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll"
+            "locale": "it"
           },
           "lib/netcoreapp3.1/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "ja",
-            "localPath": "ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll"
+            "locale": "ja"
           },
           "lib/netcoreapp3.1/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "ko",
-            "localPath": "ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll"
+            "locale": "ko"
           },
           "lib/netcoreapp3.1/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "pl",
-            "localPath": "pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll"
+            "locale": "pl"
           },
           "lib/netcoreapp3.1/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "pt-BR",
-            "localPath": "pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll"
+            "locale": "pt-BR"
           },
           "lib/netcoreapp3.1/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "ru",
-            "localPath": "ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll"
+            "locale": "ru"
           },
           "lib/netcoreapp3.1/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "tr",
-            "localPath": "tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll"
+            "locale": "tr"
           },
           "lib/netcoreapp3.1/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "zh-Hans",
-            "localPath": "zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll"
+            "locale": "zh-Hans"
           },
           "lib/netcoreapp3.1/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
-            "locale": "zh-Hant",
-            "localPath": "zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll"
+            "locale": "zh-Hant"
           }
         }
       },
@@ -2773,70 +2331,59 @@
           "Humanizer.Core": "2.14.1",
           "Microsoft.Bcl.AsyncInterfaces": "6.0.0",
           "Microsoft.CodeAnalysis.Common": "4.5.0",
-          "System.Composition": "6.0.0"
+          "System.Composition": "6.0.0",
+          "System.IO.Pipelines": "6.0.3",
+          "System.Threading.Channels": "6.0.0"
         },
         "runtime": {
           "lib/netcoreapp3.1/Microsoft.CodeAnalysis.Workspaces.dll": {
             "assemblyVersion": "4.5.0.0",
-            "fileVersion": "4.500.23.10905",
-            "localPath": "Microsoft.CodeAnalysis.Workspaces.dll"
+            "fileVersion": "4.500.23.10905"
           }
         },
         "resources": {
           "lib/netcoreapp3.1/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "cs",
-            "localPath": "cs/Microsoft.CodeAnalysis.Workspaces.resources.dll"
+            "locale": "cs"
           },
           "lib/netcoreapp3.1/de/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "de",
-            "localPath": "de/Microsoft.CodeAnalysis.Workspaces.resources.dll"
+            "locale": "de"
           },
           "lib/netcoreapp3.1/es/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "es",
-            "localPath": "es/Microsoft.CodeAnalysis.Workspaces.resources.dll"
+            "locale": "es"
           },
           "lib/netcoreapp3.1/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "fr",
-            "localPath": "fr/Microsoft.CodeAnalysis.Workspaces.resources.dll"
+            "locale": "fr"
           },
           "lib/netcoreapp3.1/it/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "it",
-            "localPath": "it/Microsoft.CodeAnalysis.Workspaces.resources.dll"
+            "locale": "it"
           },
           "lib/netcoreapp3.1/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "ja",
-            "localPath": "ja/Microsoft.CodeAnalysis.Workspaces.resources.dll"
+            "locale": "ja"
           },
           "lib/netcoreapp3.1/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "ko",
-            "localPath": "ko/Microsoft.CodeAnalysis.Workspaces.resources.dll"
+            "locale": "ko"
           },
           "lib/netcoreapp3.1/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "pl",
-            "localPath": "pl/Microsoft.CodeAnalysis.Workspaces.resources.dll"
+            "locale": "pl"
           },
           "lib/netcoreapp3.1/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "pt-BR",
-            "localPath": "pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll"
+            "locale": "pt-BR"
           },
           "lib/netcoreapp3.1/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "ru",
-            "localPath": "ru/Microsoft.CodeAnalysis.Workspaces.resources.dll"
+            "locale": "ru"
           },
           "lib/netcoreapp3.1/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "tr",
-            "localPath": "tr/Microsoft.CodeAnalysis.Workspaces.resources.dll"
+            "locale": "tr"
           },
           "lib/netcoreapp3.1/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "zh-Hans",
-            "localPath": "zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll"
+            "locale": "zh-Hans"
           },
           "lib/netcoreapp3.1/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
-            "locale": "zh-Hant",
-            "localPath": "zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll"
+            "locale": "zh-Hant"
           }
         }
       },
+      "Microsoft.CSharp/4.5.0": {},
       "Microsoft.Data.SqlClient/5.1.9": {
         "dependencies": {
           "Azure.Core": "1.41.0",
@@ -2849,13 +2396,14 @@
           "System.Configuration.ConfigurationManager": "6.0.1",
           "System.IdentityModel.Tokens.Jwt": "6.35.0",
           "System.Runtime.Caching": "6.0.0",
-          "System.Security.Permissions": "6.0.0"
+          "System.Security.Permissions": "6.0.0",
+          "System.Security.Principal.Windows": "5.0.0",
+          "System.Text.Encoding.CodePages": "6.0.0"
         },
         "runtime": {
           "lib/net6.0/Microsoft.Data.SqlClient.dll": {
             "assemblyVersion": "5.0.0.0",
-            "fileVersion": "5.19.26013.6",
-            "localPath": "Microsoft.Data.SqlClient.dll"
+            "fileVersion": "5.19.26013.6"
           }
         },
         "runtimeTargets": {
@@ -2863,15 +2411,13 @@
             "rid": "unix",
             "assetType": "runtime",
             "assemblyVersion": "5.0.0.0",
-            "fileVersion": "5.19.26013.6",
-            "localPath": "runtimes/unix/lib/net6.0/Microsoft.Data.SqlClient.dll"
+            "fileVersion": "5.19.26013.6"
           },
           "runtimes/win/lib/net6.0/Microsoft.Data.SqlClient.dll": {
             "rid": "win",
             "assetType": "runtime",
             "assemblyVersion": "5.0.0.0",
-            "fileVersion": "5.19.26013.6",
-            "localPath": "runtimes/win/lib/net6.0/Microsoft.Data.SqlClient.dll"
+            "fileVersion": "5.19.26013.6"
           }
         }
       },
@@ -2880,40 +2426,36 @@
           "runtimes/win-arm/native/Microsoft.Data.SqlClient.SNI.dll": {
             "rid": "win-arm",
             "assetType": "native",
-            "fileVersion": "5.12.0.0",
-            "localPath": "runtimes/win-arm/native/Microsoft.Data.SqlClient.SNI.dll"
+            "fileVersion": "5.12.0.0"
           },
           "runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll": {
             "rid": "win-arm64",
             "assetType": "native",
-            "fileVersion": "5.12.0.0",
-            "localPath": "runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll"
+            "fileVersion": "5.12.0.0"
           },
           "runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll": {
             "rid": "win-x64",
             "assetType": "native",
-            "fileVersion": "5.12.0.0",
-            "localPath": "runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll"
+            "fileVersion": "5.12.0.0"
           },
           "runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll": {
             "rid": "win-x86",
             "assetType": "native",
-            "fileVersion": "5.12.0.0",
-            "localPath": "runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll"
+            "fileVersion": "5.12.0.0"
           }
         }
       },
       "Microsoft.EntityFrameworkCore/8.0.34": {
         "dependencies": {
           "Microsoft.EntityFrameworkCore.Abstractions": "8.0.34",
+          "Microsoft.EntityFrameworkCore.Analyzers": "8.0.34",
           "Microsoft.Extensions.Caching.Memory": "8.0.1",
           "Microsoft.Extensions.Logging": "8.0.1"
         },
         "runtime": {
           "lib/net8.0/Microsoft.EntityFrameworkCore.dll": {
             "assemblyVersion": "8.0.34.0",
-            "fileVersion": "8.0.3426.52216",
-            "localPath": "Microsoft.EntityFrameworkCore.dll"
+            "fileVersion": "8.0.3426.52216"
           }
         }
       },
@@ -2921,11 +2463,11 @@
         "runtime": {
           "lib/net8.0/Microsoft.EntityFrameworkCore.Abstractions.dll": {
             "assemblyVersion": "8.0.34.0",
-            "fileVersion": "8.0.3426.52216",
-            "localPath": "Microsoft.EntityFrameworkCore.Abstractions.dll"
+            "fileVersion": "8.0.3426.52216"
           }
         }
       },
+      "Microsoft.EntityFrameworkCore.Analyzers/8.0.34": {},
       "Microsoft.EntityFrameworkCore.Design/8.0.34": {
         "dependencies": {
           "Humanizer.Core": "2.14.1",
@@ -2937,48 +2479,59 @@
         "runtime": {
           "lib/net8.0/Microsoft.EntityFrameworkCore.Design.dll": {
             "assemblyVersion": "8.0.34.0",
-            "fileVersion": "8.0.3426.52216",
-            "localPath": "Microsoft.EntityFrameworkCore.Design.dll"
+            "fileVersion": "8.0.3426.52216"
           }
         }
       },
       "Microsoft.EntityFrameworkCore.Relational/8.0.34": {
         "dependencies": {
-          "Microsoft.EntityFrameworkCore": "8.0.34"
+          "Microsoft.EntityFrameworkCore": "8.0.34",
+          "Microsoft.Extensions.Configuration.Abstractions": "8.0.0"
         },
         "runtime": {
           "lib/net8.0/Microsoft.EntityFrameworkCore.Relational.dll": {
             "assemblyVersion": "8.0.34.0",
-            "fileVersion": "8.0.3426.52216",
-            "localPath": "Microsoft.EntityFrameworkCore.Relational.dll"
+            "fileVersion": "8.0.3426.52216"
           }
         }
       },
       "Microsoft.EntityFrameworkCore.SqlServer/8.0.34": {
         "dependencies": {
           "Microsoft.Data.SqlClient": "5.1.9",
-          "Microsoft.EntityFrameworkCore.Relational": "8.0.34"
+          "Microsoft.EntityFrameworkCore.Relational": "8.0.34",
+          "System.Formats.Asn1": "8.0.2"
         },
         "runtime": {
           "lib/net8.0/Microsoft.EntityFrameworkCore.SqlServer.dll": {
             "assemblyVersion": "8.0.34.0",
-            "fileVersion": "8.0.3426.52216",
-            "localPath": "Microsoft.EntityFrameworkCore.SqlServer.dll"
+            "fileVersion": "8.0.3426.52216"
           }
+        }
+      },
+      "Microsoft.Extensions.ApiDescription.Server/6.0.5": {},
+      "Microsoft.Extensions.Caching.Abstractions/8.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Primitives": "8.0.0"
         }
       },
       "Microsoft.Extensions.Caching.Memory/8.0.1": {
         "dependencies": {
+          "Microsoft.Extensions.Caching.Abstractions": "8.0.0",
           "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2",
           "Microsoft.Extensions.Logging.Abstractions": "8.0.2",
-          "Microsoft.Extensions.Options": "8.0.2"
+          "Microsoft.Extensions.Options": "8.0.2",
+          "Microsoft.Extensions.Primitives": "8.0.0"
         },
         "runtime": {
           "lib/net8.0/Microsoft.Extensions.Caching.Memory.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.1024.46610",
-            "localPath": "Microsoft.Extensions.Caching.Memory.dll"
+            "fileVersion": "8.0.1024.46610"
           }
+        }
+      },
+      "Microsoft.Extensions.Configuration.Abstractions/8.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Primitives": "8.0.0"
         }
       },
       "Microsoft.Extensions.DependencyInjection/8.0.1": {
@@ -2988,8 +2541,7 @@
         "runtime": {
           "lib/net8.0/Microsoft.Extensions.DependencyInjection.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.1024.46610",
-            "localPath": "Microsoft.Extensions.DependencyInjection.dll"
+            "fileVersion": "8.0.1024.46610"
           }
         }
       },
@@ -2997,8 +2549,7 @@
         "runtime": {
           "lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.1024.46610",
-            "localPath": "Microsoft.Extensions.DependencyInjection.Abstractions.dll"
+            "fileVersion": "8.0.1024.46610"
           }
         }
       },
@@ -3006,8 +2557,7 @@
         "runtime": {
           "lib/net8.0/Microsoft.Extensions.DependencyModel.dll": {
             "assemblyVersion": "8.0.0.2",
-            "fileVersion": "8.0.1024.46610",
-            "localPath": "Microsoft.Extensions.DependencyModel.dll"
+            "fileVersion": "8.0.1024.46610"
           }
         }
       },
@@ -3020,8 +2570,7 @@
         "runtime": {
           "lib/net8.0/Microsoft.Extensions.Logging.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.1024.46610",
-            "localPath": "Microsoft.Extensions.Logging.dll"
+            "fileVersion": "8.0.1024.46610"
           }
         }
       },
@@ -3032,32 +2581,32 @@
         "runtime": {
           "lib/net8.0/Microsoft.Extensions.Logging.Abstractions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.1024.46610",
-            "localPath": "Microsoft.Extensions.Logging.Abstractions.dll"
+            "fileVersion": "8.0.1024.46610"
           }
         }
       },
       "Microsoft.Extensions.Options/8.0.2": {
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2"
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2",
+          "Microsoft.Extensions.Primitives": "8.0.0"
         },
         "runtime": {
           "lib/net8.0/Microsoft.Extensions.Options.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.224.6711",
-            "localPath": "Microsoft.Extensions.Options.dll"
+            "fileVersion": "8.0.224.6711"
           }
         }
       },
+      "Microsoft.Extensions.Primitives/8.0.0": {},
       "Microsoft.Identity.Client/4.76.0": {
         "dependencies": {
-          "Microsoft.IdentityModel.Abstractions": "6.35.0"
+          "Microsoft.IdentityModel.Abstractions": "6.35.0",
+          "System.Diagnostics.DiagnosticSource": "6.0.1"
         },
         "runtime": {
           "lib/net8.0/Microsoft.Identity.Client.dll": {
             "assemblyVersion": "4.76.0.0",
-            "fileVersion": "4.76.0.0",
-            "localPath": "Microsoft.Identity.Client.dll"
+            "fileVersion": "4.76.0.0"
           }
         }
       },
@@ -3069,8 +2618,7 @@
         "runtime": {
           "lib/net6.0/Microsoft.Identity.Client.Extensions.Msal.dll": {
             "assemblyVersion": "4.65.0.0",
-            "fileVersion": "4.65.0.0",
-            "localPath": "Microsoft.Identity.Client.Extensions.Msal.dll"
+            "fileVersion": "4.65.0.0"
           }
         }
       },
@@ -3078,20 +2626,21 @@
         "runtime": {
           "lib/net6.0/Microsoft.IdentityModel.Abstractions.dll": {
             "assemblyVersion": "6.35.0.0",
-            "fileVersion": "6.35.0.41201",
-            "localPath": "Microsoft.IdentityModel.Abstractions.dll"
+            "fileVersion": "6.35.0.41201"
           }
         }
       },
       "Microsoft.IdentityModel.JsonWebTokens/6.35.0": {
         "dependencies": {
-          "Microsoft.IdentityModel.Tokens": "6.35.0"
+          "Microsoft.IdentityModel.Tokens": "6.35.0",
+          "System.Text.Encoding": "4.3.0",
+          "System.Text.Encodings.Web": "4.7.2",
+          "System.Text.Json": "4.7.2"
         },
         "runtime": {
           "lib/net6.0/Microsoft.IdentityModel.JsonWebTokens.dll": {
             "assemblyVersion": "6.35.0.0",
-            "fileVersion": "6.35.0.41201",
-            "localPath": "Microsoft.IdentityModel.JsonWebTokens.dll"
+            "fileVersion": "6.35.0.41201"
           }
         }
       },
@@ -3102,8 +2651,7 @@
         "runtime": {
           "lib/net6.0/Microsoft.IdentityModel.Logging.dll": {
             "assemblyVersion": "6.35.0.0",
-            "fileVersion": "6.35.0.41201",
-            "localPath": "Microsoft.IdentityModel.Logging.dll"
+            "fileVersion": "6.35.0.41201"
           }
         }
       },
@@ -3115,8 +2663,7 @@
         "runtime": {
           "lib/net6.0/Microsoft.IdentityModel.Protocols.dll": {
             "assemblyVersion": "6.35.0.0",
-            "fileVersion": "6.35.0.41201",
-            "localPath": "Microsoft.IdentityModel.Protocols.dll"
+            "fileVersion": "6.35.0.41201"
           }
         }
       },
@@ -3128,29 +2675,30 @@
         "runtime": {
           "lib/net6.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll": {
             "assemblyVersion": "6.35.0.0",
-            "fileVersion": "6.35.0.41201",
-            "localPath": "Microsoft.IdentityModel.Protocols.OpenIdConnect.dll"
+            "fileVersion": "6.35.0.41201"
           }
         }
       },
       "Microsoft.IdentityModel.Tokens/6.35.0": {
         "dependencies": {
-          "Microsoft.IdentityModel.Logging": "6.35.0"
+          "Microsoft.CSharp": "4.5.0",
+          "Microsoft.IdentityModel.Logging": "6.35.0",
+          "System.Security.Cryptography.Cng": "4.5.0"
         },
         "runtime": {
           "lib/net6.0/Microsoft.IdentityModel.Tokens.dll": {
             "assemblyVersion": "6.35.0.0",
-            "fileVersion": "6.35.0.41201",
-            "localPath": "Microsoft.IdentityModel.Tokens.dll"
+            "fileVersion": "6.35.0.41201"
           }
         }
       },
+      "Microsoft.NETCore.Platforms/1.1.0": {},
+      "Microsoft.NETCore.Targets/1.1.0": {},
       "Microsoft.OpenApi/1.6.14": {
         "runtime": {
           "lib/netstandard2.0/Microsoft.OpenApi.dll": {
             "assemblyVersion": "1.6.14.0",
-            "fileVersion": "1.6.14.0",
-            "localPath": "Microsoft.OpenApi.dll"
+            "fileVersion": "1.6.14.0"
           }
         }
       },
@@ -3158,8 +2706,7 @@
         "runtime": {
           "lib/netstandard2.0/Microsoft.SqlServer.Server.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.0.0.0",
-            "localPath": "Microsoft.SqlServer.Server.dll"
+            "fileVersion": "1.0.0.0"
           }
         }
       },
@@ -3167,8 +2714,7 @@
         "runtime": {
           "lib/net6.0/Microsoft.Win32.SystemEvents.dll": {
             "assemblyVersion": "6.0.0.0",
-            "fileVersion": "6.0.21.52210",
-            "localPath": "Microsoft.Win32.SystemEvents.dll"
+            "fileVersion": "6.0.21.52210"
           }
         },
         "runtimeTargets": {
@@ -3176,8 +2722,7 @@
             "rid": "win",
             "assetType": "runtime",
             "assemblyVersion": "6.0.0.0",
-            "fileVersion": "6.0.21.52210",
-            "localPath": "runtimes/win/lib/net6.0/Microsoft.Win32.SystemEvents.dll"
+            "fileVersion": "6.0.21.52210"
           }
         }
       },
@@ -3188,13 +2733,13 @@
         "runtime": {
           "lib/netstandard2.0/Mono.TextTemplating.dll": {
             "assemblyVersion": "2.2.0.0",
-            "fileVersion": "2.2.1.1",
-            "localPath": "Mono.TextTemplating.dll"
+            "fileVersion": "2.2.1.1"
           }
         }
       },
       "Swashbuckle.AspNetCore/6.6.2": {
         "dependencies": {
+          "Microsoft.Extensions.ApiDescription.Server": "6.0.5",
           "Swashbuckle.AspNetCore.Swagger": "6.6.2",
           "Swashbuckle.AspNetCore.SwaggerGen": "6.6.2",
           "Swashbuckle.AspNetCore.SwaggerUI": "6.6.2"
@@ -3207,8 +2752,7 @@
         "runtime": {
           "lib/net8.0/Swashbuckle.AspNetCore.Swagger.dll": {
             "assemblyVersion": "6.6.2.0",
-            "fileVersion": "6.6.2.401",
-            "localPath": "Swashbuckle.AspNetCore.Swagger.dll"
+            "fileVersion": "6.6.2.401"
           }
         }
       },
@@ -3219,8 +2763,7 @@
         "runtime": {
           "lib/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll": {
             "assemblyVersion": "6.6.2.0",
-            "fileVersion": "6.6.2.401",
-            "localPath": "Swashbuckle.AspNetCore.SwaggerGen.dll"
+            "fileVersion": "6.6.2.401"
           }
         }
       },
@@ -3228,20 +2771,19 @@
         "runtime": {
           "lib/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll": {
             "assemblyVersion": "6.6.2.0",
-            "fileVersion": "6.6.2.401",
-            "localPath": "Swashbuckle.AspNetCore.SwaggerUI.dll"
+            "fileVersion": "6.6.2.401"
           }
         }
       },
       "System.ClientModel/1.0.0": {
         "dependencies": {
-          "System.Memory.Data": "1.0.2"
+          "System.Memory.Data": "1.0.2",
+          "System.Text.Json": "4.7.2"
         },
         "runtime": {
           "lib/net6.0/System.ClientModel.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.0.24.5302",
-            "localPath": "System.ClientModel.dll"
+            "fileVersion": "1.0.24.5302"
           }
         }
       },
@@ -3249,9 +2791,13 @@
         "runtime": {
           "lib/netstandard2.0/System.CodeDom.dll": {
             "assemblyVersion": "4.0.0.0",
-            "fileVersion": "4.6.25519.3",
-            "localPath": "System.CodeDom.dll"
+            "fileVersion": "4.6.25519.3"
           }
+        }
+      },
+      "System.Collections.Immutable/6.0.0": {
+        "dependencies": {
+          "System.Runtime.CompilerServices.Unsafe": "6.0.0"
         }
       },
       "System.Composition/6.0.0": {
@@ -3267,8 +2813,7 @@
         "runtime": {
           "lib/net6.0/System.Composition.AttributedModel.dll": {
             "assemblyVersion": "6.0.0.0",
-            "fileVersion": "6.0.21.52210",
-            "localPath": "System.Composition.AttributedModel.dll"
+            "fileVersion": "6.0.21.52210"
           }
         }
       },
@@ -3279,8 +2824,7 @@
         "runtime": {
           "lib/net6.0/System.Composition.Convention.dll": {
             "assemblyVersion": "6.0.0.0",
-            "fileVersion": "6.0.21.52210",
-            "localPath": "System.Composition.Convention.dll"
+            "fileVersion": "6.0.21.52210"
           }
         }
       },
@@ -3291,8 +2835,7 @@
         "runtime": {
           "lib/net6.0/System.Composition.Hosting.dll": {
             "assemblyVersion": "6.0.0.0",
-            "fileVersion": "6.0.21.52210",
-            "localPath": "System.Composition.Hosting.dll"
+            "fileVersion": "6.0.21.52210"
           }
         }
       },
@@ -3300,8 +2843,7 @@
         "runtime": {
           "lib/net6.0/System.Composition.Runtime.dll": {
             "assemblyVersion": "6.0.0.0",
-            "fileVersion": "6.0.21.52210",
-            "localPath": "System.Composition.Runtime.dll"
+            "fileVersion": "6.0.21.52210"
           }
         }
       },
@@ -3314,8 +2856,7 @@
         "runtime": {
           "lib/net6.0/System.Composition.TypedParts.dll": {
             "assemblyVersion": "6.0.0.0",
-            "fileVersion": "6.0.21.52210",
-            "localPath": "System.Composition.TypedParts.dll"
+            "fileVersion": "6.0.21.52210"
           }
         }
       },
@@ -3327,9 +2868,13 @@
         "runtime": {
           "lib/net6.0/System.Configuration.ConfigurationManager.dll": {
             "assemblyVersion": "6.0.0.0",
-            "fileVersion": "6.0.922.41905",
-            "localPath": "System.Configuration.ConfigurationManager.dll"
+            "fileVersion": "6.0.922.41905"
           }
+        }
+      },
+      "System.Diagnostics.DiagnosticSource/6.0.1": {
+        "dependencies": {
+          "System.Runtime.CompilerServices.Unsafe": "6.0.0"
         }
       },
       "System.Drawing.Common/6.0.0": {
@@ -3339,8 +2884,7 @@
         "runtime": {
           "lib/net6.0/System.Drawing.Common.dll": {
             "assemblyVersion": "6.0.0.0",
-            "fileVersion": "6.0.21.52210",
-            "localPath": "System.Drawing.Common.dll"
+            "fileVersion": "6.0.21.52210"
           }
         },
         "runtimeTargets": {
@@ -3348,18 +2892,17 @@
             "rid": "unix",
             "assetType": "runtime",
             "assemblyVersion": "6.0.0.0",
-            "fileVersion": "6.0.21.52210",
-            "localPath": "runtimes/unix/lib/net6.0/System.Drawing.Common.dll"
+            "fileVersion": "6.0.21.52210"
           },
           "runtimes/win/lib/net6.0/System.Drawing.Common.dll": {
             "rid": "win",
             "assetType": "runtime",
             "assemblyVersion": "6.0.0.0",
-            "fileVersion": "6.0.21.52210",
-            "localPath": "runtimes/win/lib/net6.0/System.Drawing.Common.dll"
+            "fileVersion": "6.0.21.52210"
           }
         }
       },
+      "System.Formats.Asn1/8.0.2": {},
       "System.IdentityModel.Tokens.Jwt/6.35.0": {
         "dependencies": {
           "Microsoft.IdentityModel.JsonWebTokens": "6.35.0",
@@ -3368,18 +2911,34 @@
         "runtime": {
           "lib/net6.0/System.IdentityModel.Tokens.Jwt.dll": {
             "assemblyVersion": "6.35.0.0",
-            "fileVersion": "6.35.0.41201",
-            "localPath": "System.IdentityModel.Tokens.Jwt.dll"
+            "fileVersion": "6.35.0.41201"
           }
         }
       },
+      "System.IO.Pipelines/6.0.3": {},
+      "System.Memory/4.5.4": {},
       "System.Memory.Data/1.0.2": {
+        "dependencies": {
+          "System.Text.Encodings.Web": "4.7.2",
+          "System.Text.Json": "4.7.2"
+        },
         "runtime": {
           "lib/netstandard2.0/System.Memory.Data.dll": {
             "assemblyVersion": "1.0.2.0",
-            "fileVersion": "1.0.221.20802",
-            "localPath": "System.Memory.Data.dll"
+            "fileVersion": "1.0.221.20802"
           }
+        }
+      },
+      "System.Numerics.Vectors/4.5.0": {},
+      "System.Reflection.Metadata/6.0.1": {
+        "dependencies": {
+          "System.Collections.Immutable": "6.0.0"
+        }
+      },
+      "System.Runtime/4.3.0": {
+        "dependencies": {
+          "Microsoft.NETCore.Platforms": "1.1.0",
+          "Microsoft.NETCore.Targets": "1.1.0"
         }
       },
       "System.Runtime.Caching/6.0.0": {
@@ -3389,8 +2948,7 @@
         "runtime": {
           "lib/net6.0/System.Runtime.Caching.dll": {
             "assemblyVersion": "4.0.0.0",
-            "fileVersion": "6.0.21.52210",
-            "localPath": "System.Runtime.Caching.dll"
+            "fileVersion": "6.0.21.52210"
           }
         },
         "runtimeTargets": {
@@ -3398,17 +2956,18 @@
             "rid": "win",
             "assetType": "runtime",
             "assemblyVersion": "4.0.0.0",
-            "fileVersion": "6.0.21.52210",
-            "localPath": "runtimes/win/lib/net6.0/System.Runtime.Caching.dll"
+            "fileVersion": "6.0.21.52210"
           }
         }
       },
+      "System.Runtime.CompilerServices.Unsafe/6.0.0": {},
+      "System.Security.AccessControl/6.0.0": {},
+      "System.Security.Cryptography.Cng/4.5.0": {},
       "System.Security.Cryptography.ProtectedData/6.0.0": {
         "runtime": {
           "lib/net6.0/System.Security.Cryptography.ProtectedData.dll": {
             "assemblyVersion": "6.0.0.0",
-            "fileVersion": "6.0.21.52210",
-            "localPath": "System.Security.Cryptography.ProtectedData.dll"
+            "fileVersion": "6.0.21.52210"
           }
         },
         "runtimeTargets": {
@@ -3416,23 +2975,39 @@
             "rid": "win",
             "assetType": "runtime",
             "assemblyVersion": "6.0.0.0",
-            "fileVersion": "6.0.21.52210",
-            "localPath": "runtimes/win/lib/net6.0/System.Security.Cryptography.ProtectedData.dll"
+            "fileVersion": "6.0.21.52210"
           }
         }
       },
       "System.Security.Permissions/6.0.0": {
         "dependencies": {
+          "System.Security.AccessControl": "6.0.0",
           "System.Windows.Extensions": "6.0.0"
         },
         "runtime": {
           "lib/net6.0/System.Security.Permissions.dll": {
             "assemblyVersion": "6.0.0.0",
-            "fileVersion": "6.0.21.52210",
-            "localPath": "System.Security.Permissions.dll"
+            "fileVersion": "6.0.21.52210"
           }
         }
       },
+      "System.Security.Principal.Windows/5.0.0": {},
+      "System.Text.Encoding/4.3.0": {
+        "dependencies": {
+          "Microsoft.NETCore.Platforms": "1.1.0",
+          "Microsoft.NETCore.Targets": "1.1.0",
+          "System.Runtime": "4.3.0"
+        }
+      },
+      "System.Text.Encoding.CodePages/6.0.0": {
+        "dependencies": {
+          "System.Runtime.CompilerServices.Unsafe": "6.0.0"
+        }
+      },
+      "System.Text.Encodings.Web/4.7.2": {},
+      "System.Text.Json/4.7.2": {},
+      "System.Threading.Channels/6.0.0": {},
+      "System.Threading.Tasks.Extensions/4.5.4": {},
       "System.Windows.Extensions/6.0.0": {
         "dependencies": {
           "System.Drawing.Common": "6.0.0"
@@ -3440,8 +3015,7 @@
         "runtime": {
           "lib/net6.0/System.Windows.Extensions.dll": {
             "assemblyVersion": "6.0.0.0",
-            "fileVersion": "6.0.21.52210",
-            "localPath": "System.Windows.Extensions.dll"
+            "fileVersion": "6.0.21.52210"
           }
         },
         "runtimeTargets": {
@@ -3449,8 +3023,7 @@
             "rid": "win",
             "assetType": "runtime",
             "assemblyVersion": "6.0.0.0",
-            "fileVersion": "6.0.21.52210",
-            "localPath": "runtimes/win/lib/net6.0/System.Windows.Extensions.dll"
+            "fileVersion": "6.0.21.52210"
           }
         }
       }
@@ -3539,6 +3112,13 @@
       "path": "microsoft.bcl.asyncinterfaces/6.0.0",
       "hashPath": "microsoft.bcl.asyncinterfaces.6.0.0.nupkg.sha512"
     },
+    "Microsoft.CodeAnalysis.Analyzers/3.3.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-j/rOZtLMVJjrfLRlAMckJLPW/1rze9MT1yfWqSIbUPGRu1m1P0fuo9PmqapwsmePfGB5PJrudQLvmUOAMF0DqQ==",
+      "path": "microsoft.codeanalysis.analyzers/3.3.3",
+      "hashPath": "microsoft.codeanalysis.analyzers.3.3.3.nupkg.sha512"
+    },
     "Microsoft.CodeAnalysis.Common/4.5.0": {
       "type": "package",
       "serviceable": true,
@@ -3566,6 +3146,13 @@
       "sha512": "sha512-l4dDRmGELXG72XZaonnOeORyD/T5RpEu5LGHOUIhnv+MmUWDY/m1kWXGwtcgQ5CJ5ynkFiRnIYzTKXYjUs7rbw==",
       "path": "microsoft.codeanalysis.workspaces.common/4.5.0",
       "hashPath": "microsoft.codeanalysis.workspaces.common.4.5.0.nupkg.sha512"
+    },
+    "Microsoft.CSharp/4.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-kaj6Wb4qoMuH3HySFJhxwQfe8R/sJsNJnANrvv8WdFPMoNbKY5htfNscv+LHCu5ipz+49m2e+WQXpLXr9XYemQ==",
+      "path": "microsoft.csharp/4.5.0",
+      "hashPath": "microsoft.csharp.4.5.0.nupkg.sha512"
     },
     "Microsoft.Data.SqlClient/5.1.9": {
       "type": "package",
@@ -3595,6 +3182,13 @@
       "path": "microsoft.entityframeworkcore.abstractions/8.0.34",
       "hashPath": "microsoft.entityframeworkcore.abstractions.8.0.34.nupkg.sha512"
     },
+    "Microsoft.EntityFrameworkCore.Analyzers/8.0.34": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-hrOJEV6XKuPsd7EI1nxY5Zrl4I1auwvgIqXaiMgfj6XhZUrxlB9Uhcg8NSkYO7+V0OIQ6zdH5AY6YtQzKtfGaQ==",
+      "path": "microsoft.entityframeworkcore.analyzers/8.0.34",
+      "hashPath": "microsoft.entityframeworkcore.analyzers.8.0.34.nupkg.sha512"
+    },
     "Microsoft.EntityFrameworkCore.Design/8.0.34": {
       "type": "package",
       "serviceable": true,
@@ -3616,12 +3210,33 @@
       "path": "microsoft.entityframeworkcore.sqlserver/8.0.34",
       "hashPath": "microsoft.entityframeworkcore.sqlserver.8.0.34.nupkg.sha512"
     },
+    "Microsoft.Extensions.ApiDescription.Server/6.0.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Ckb5EDBUNJdFWyajfXzUIMRkhf52fHZOQuuZg/oiu8y7zDCVwD0iHhew6MnThjHmevanpxL3f5ci2TtHQEN6bw==",
+      "path": "microsoft.extensions.apidescription.server/6.0.5",
+      "hashPath": "microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Caching.Abstractions/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3KuSxeHoNYdxVYfg2IRZCThcrlJ1XJqIXkAWikCsbm5C/bCjv7G0WoKDyuR98Q+T607QT2Zl5GsbGRkENcV2yQ==",
+      "path": "microsoft.extensions.caching.abstractions/8.0.0",
+      "hashPath": "microsoft.extensions.caching.abstractions.8.0.0.nupkg.sha512"
+    },
     "Microsoft.Extensions.Caching.Memory/8.0.1": {
       "type": "package",
       "serviceable": true,
       "sha512": "sha512-HFDnhYLccngrzyGgHkjEDU5FMLn4MpOsr5ElgsBMC4yx6lJh4jeWO7fHS8+TXPq+dgxCmUa/Trl8svObmwW4QA==",
       "path": "microsoft.extensions.caching.memory/8.0.1",
       "hashPath": "microsoft.extensions.caching.memory.8.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.Abstractions/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3lE/iLSutpgX1CC0NOW70FJoGARRHbyKmG7dc0klnUZ9Dd9hS6N/POPWhKhMLCEuNN5nXEY5agmlFtH562vqhQ==",
+      "path": "microsoft.extensions.configuration.abstractions/8.0.0",
+      "hashPath": "microsoft.extensions.configuration.abstractions.8.0.0.nupkg.sha512"
     },
     "Microsoft.Extensions.DependencyInjection/8.0.1": {
       "type": "package",
@@ -3664,6 +3279,13 @@
       "sha512": "sha512-dWGKvhFybsaZpGmzkGCbNNwBD1rVlWzrZKANLW/CcbFJpCEceMCGzT7zZwHOGBCbwM0SzBuceMj5HN1LKV1QqA==",
       "path": "microsoft.extensions.options/8.0.2",
       "hashPath": "microsoft.extensions.options.8.0.2.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Primitives/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-bXJEZrW9ny8vjMF1JV253WeLhpEVzFo1lyaZu1vQ4ZxWUlVvknZ/+ftFgVheLubb4eZPSwwxBeqS1JkCOjxd8g==",
+      "path": "microsoft.extensions.primitives/8.0.0",
+      "hashPath": "microsoft.extensions.primitives.8.0.0.nupkg.sha512"
     },
     "Microsoft.Identity.Client/4.76.0": {
       "type": "package",
@@ -3720,6 +3342,20 @@
       "sha512": "sha512-RN7lvp7s3Boucg1NaNAbqDbxtlLj5Qeb+4uSS1TeK5FSBVM40P4DKaTKChT43sHyKfh7V0zkrMph6DdHvyA4bg==",
       "path": "microsoft.identitymodel.tokens/6.35.0",
       "hashPath": "microsoft.identitymodel.tokens.6.35.0.nupkg.sha512"
+    },
+    "Microsoft.NETCore.Platforms/1.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-kz0PEW2lhqygehI/d6XsPCQzD7ff7gUJaVGPVETX611eadGsA3A877GdSlU0LRVMCTH/+P3o2iDTak+S08V2+A==",
+      "path": "microsoft.netcore.platforms/1.1.0",
+      "hashPath": "microsoft.netcore.platforms.1.1.0.nupkg.sha512"
+    },
+    "Microsoft.NETCore.Targets/1.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-aOZA3BWfz9RXjpzt0sRJJMjAscAUm3Hoa4UWAfceV9UTYxgwZ1lZt5nO2myFf+/jetYQo4uTP7zS8sJY67BBxg==",
+      "path": "microsoft.netcore.targets/1.1.0",
+      "hashPath": "microsoft.netcore.targets.1.1.0.nupkg.sha512"
     },
     "Microsoft.OpenApi/1.6.14": {
       "type": "package",
@@ -3791,6 +3427,13 @@
       "path": "system.codedom/4.4.0",
       "hashPath": "system.codedom.4.4.0.nupkg.sha512"
     },
+    "System.Collections.Immutable/6.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-l4zZJ1WU2hqpQQHXz1rvC3etVZN+2DLmQMO79FhOTZHMn8tDRr+WU287sbomD0BETlmKDn0ygUgVy9k5xkkJdA==",
+      "path": "system.collections.immutable/6.0.0",
+      "hashPath": "system.collections.immutable.6.0.0.nupkg.sha512"
+    },
     "System.Composition/6.0.0": {
       "type": "package",
       "serviceable": true,
@@ -3840,12 +3483,26 @@
       "path": "system.configuration.configurationmanager/6.0.1",
       "hashPath": "system.configuration.configurationmanager.6.0.1.nupkg.sha512"
     },
+    "System.Diagnostics.DiagnosticSource/6.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-KiLYDu2k2J82Q9BJpWiuQqCkFjRBWVq4jDzKKWawVi9KWzyD0XG3cmfX0vqTQlL14Wi9EufJrbL0+KCLTbqWiQ==",
+      "path": "system.diagnostics.diagnosticsource/6.0.1",
+      "hashPath": "system.diagnostics.diagnosticsource.6.0.1.nupkg.sha512"
+    },
     "System.Drawing.Common/6.0.0": {
       "type": "package",
       "serviceable": true,
       "sha512": "sha512-NfuoKUiP2nUWwKZN6twGqXioIe1zVD0RIj2t976A+czLHr2nY454RwwXs6JU9Htc6mwqL6Dn/nEL3dpVf2jOhg==",
       "path": "system.drawing.common/6.0.0",
       "hashPath": "system.drawing.common.6.0.0.nupkg.sha512"
+    },
+    "System.Formats.Asn1/8.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-yUsFqNGa7tbwm5QOOnOR3VSoh8a0Yki39mTbhOnErdbg8hVSFtrK0EXerj286PXcegiF1LkE7lL++qqMZW5jIQ==",
+      "path": "system.formats.asn1/8.0.2",
+      "hashPath": "system.formats.asn1.8.0.2.nupkg.sha512"
     },
     "System.IdentityModel.Tokens.Jwt/6.35.0": {
       "type": "package",
@@ -3854,6 +3511,20 @@
       "path": "system.identitymodel.tokens.jwt/6.35.0",
       "hashPath": "system.identitymodel.tokens.jwt.6.35.0.nupkg.sha512"
     },
+    "System.IO.Pipelines/6.0.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ryTgF+iFkpGZY1vRQhfCzX0xTdlV3pyaTTqRu2ETbEv+HlV7O6y7hyQURnghNIXvctl5DuZ//Dpks6HdL/Txgw==",
+      "path": "system.io.pipelines/6.0.3",
+      "hashPath": "system.io.pipelines.6.0.3.nupkg.sha512"
+    },
+    "System.Memory/4.5.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-1MbJTHS1lZ4bS4FmsJjnuGJOu88ZzTT2rLvrhW7Ygic+pC0NWA+3hgAen0HRdsocuQXCkUTdFn9yHJJhsijDXw==",
+      "path": "system.memory/4.5.4",
+      "hashPath": "system.memory.4.5.4.nupkg.sha512"
+    },
     "System.Memory.Data/1.0.2": {
       "type": "package",
       "serviceable": true,
@@ -3861,12 +3532,54 @@
       "path": "system.memory.data/1.0.2",
       "hashPath": "system.memory.data.1.0.2.nupkg.sha512"
     },
+    "System.Numerics.Vectors/4.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-QQTlPTl06J/iiDbJCiepZ4H//BVraReU4O4EoRw1U02H5TLUIT7xn3GnDp9AXPSlJUDyFs4uWjWafNX6WrAojQ==",
+      "path": "system.numerics.vectors/4.5.0",
+      "hashPath": "system.numerics.vectors.4.5.0.nupkg.sha512"
+    },
+    "System.Reflection.Metadata/6.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-III/lNMSn0ZRBuM9m5Cgbiho5j81u0FAEagFX5ta2DKbljZ3T0IpD8j+BIiHQPeKqJppWS9bGEp6JnKnWKze0g==",
+      "path": "system.reflection.metadata/6.0.1",
+      "hashPath": "system.reflection.metadata.6.0.1.nupkg.sha512"
+    },
+    "System.Runtime/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-JufQi0vPQ0xGnAczR13AUFglDyVYt4Kqnz1AZaiKZ5+GICq0/1MH/mO/eAJHt/mHW1zjKBJd7kV26SrxddAhiw==",
+      "path": "system.runtime/4.3.0",
+      "hashPath": "system.runtime.4.3.0.nupkg.sha512"
+    },
     "System.Runtime.Caching/6.0.0": {
       "type": "package",
       "serviceable": true,
       "sha512": "sha512-E0e03kUp5X2k+UAoVl6efmI7uU7JRBWi5EIdlQ7cr0NpBGjHG4fWII35PgsBY9T4fJQ8E4QPsL0rKksU9gcL5A==",
       "path": "system.runtime.caching/6.0.0",
       "hashPath": "system.runtime.caching.6.0.0.nupkg.sha512"
+    },
+    "System.Runtime.CompilerServices.Unsafe/6.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-/iUeP3tq1S0XdNNoMz5C9twLSrM/TH+qElHkXWaPvuNOt+99G75NrV0OS2EqHx5wMN7popYjpc8oTjC1y16DLg==",
+      "path": "system.runtime.compilerservices.unsafe/6.0.0",
+      "hashPath": "system.runtime.compilerservices.unsafe.6.0.0.nupkg.sha512"
+    },
+    "System.Security.AccessControl/6.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-AUADIc0LIEQe7MzC+I0cl0rAT8RrTAKFHl53yHjEUzNVIaUlhFY11vc2ebiVJzVBuOzun6F7FBA+8KAbGTTedQ==",
+      "path": "system.security.accesscontrol/6.0.0",
+      "hashPath": "system.security.accesscontrol.6.0.0.nupkg.sha512"
+    },
+    "System.Security.Cryptography.Cng/4.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-WG3r7EyjUe9CMPFSs6bty5doUqT+q9pbI80hlNzo2SkPkZ4VTuZkGWjpp77JB8+uaL4DFPRdBsAY+DX3dBK92A==",
+      "path": "system.security.cryptography.cng/4.5.0",
+      "hashPath": "system.security.cryptography.cng.4.5.0.nupkg.sha512"
     },
     "System.Security.Cryptography.ProtectedData/6.0.0": {
       "type": "package",
@@ -3881,6 +3594,55 @@
       "sha512": "sha512-T/uuc7AklkDoxmcJ7LGkyX1CcSviZuLCa4jg3PekfJ7SU0niF0IVTXwUiNVP9DSpzou2PpxJ+eNY2IfDM90ZCg==",
       "path": "system.security.permissions/6.0.0",
       "hashPath": "system.security.permissions.6.0.0.nupkg.sha512"
+    },
+    "System.Security.Principal.Windows/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-t0MGLukB5WAVU9bO3MGzvlGnyJPgUlcwerXn1kzBRjwLKixT96XV0Uza41W49gVd8zEMFu9vQEFlv0IOrytICA==",
+      "path": "system.security.principal.windows/5.0.0",
+      "hashPath": "system.security.principal.windows.5.0.0.nupkg.sha512"
+    },
+    "System.Text.Encoding/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-BiIg+KWaSDOITze6jGQynxg64naAPtqGHBwDrLaCtixsa5bKiR8dpPOHA7ge3C0JJQizJE+sfkz1wV+BAKAYZw==",
+      "path": "system.text.encoding/4.3.0",
+      "hashPath": "system.text.encoding.4.3.0.nupkg.sha512"
+    },
+    "System.Text.Encoding.CodePages/6.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ZFCILZuOvtKPauZ/j/swhvw68ZRi9ATCfvGbk1QfydmcXBkIWecWKn/250UH7rahZ5OoDBaiAudJtPvLwzw85A==",
+      "path": "system.text.encoding.codepages/6.0.0",
+      "hashPath": "system.text.encoding.codepages.6.0.0.nupkg.sha512"
+    },
+    "System.Text.Encodings.Web/4.7.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-iTUgB/WtrZ1sWZs84F2hwyQhiRH6QNjQv2DkwrH+WP6RoFga2Q1m3f9/Q7FG8cck8AdHitQkmkXSY8qylcDmuA==",
+      "path": "system.text.encodings.web/4.7.2",
+      "hashPath": "system.text.encodings.web.4.7.2.nupkg.sha512"
+    },
+    "System.Text.Json/4.7.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-TcMd95wcrubm9nHvJEQs70rC0H/8omiSGGpU4FQ/ZA1URIqD4pjmFJh2Mfv1yH1eHgJDWTi2hMDXwTET+zOOyg==",
+      "path": "system.text.json/4.7.2",
+      "hashPath": "system.text.json.4.7.2.nupkg.sha512"
+    },
+    "System.Threading.Channels/6.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-TY8/9+tI0mNaUMgntOxxaq2ndTkdXqLSxvPmas7XEqOlv9lQtB7wLjYGd756lOaO7Dvb5r/WXhluM+0Xe87v5Q==",
+      "path": "system.threading.channels/6.0.0",
+      "hashPath": "system.threading.channels.6.0.0.nupkg.sha512"
+    },
+    "System.Threading.Tasks.Extensions/4.5.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zteT+G8xuGu6mS+mzDzYXbzS7rd3K6Fjb9RiZlYlJPam2/hU7JCBZBVEcywNuR+oZ1ncTvc/cq0faRr3P01OVg==",
+      "path": "system.threading.tasks.extensions/4.5.4",
+      "hashPath": "system.threading.tasks.extensions.4.5.4.nupkg.sha512"
     },
     "System.Windows.Extensions/6.0.0": {
       "type": "package",
