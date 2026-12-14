@@ -566,3 +566,10 @@ footer {
   .tv-footer { align-items: flex-start; flex-direction: column; }
   .tv-notice { width: 100%; }
 }
+.brand-logo {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  border-radius: 8px;
+  display: block;
+}
