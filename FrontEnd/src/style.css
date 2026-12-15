@@ -1,24 +1,30 @@
 :root {
-  --navy-950: #0b1624;
-  --navy-900: #12243a;
-  --navy-800: #1b3657;
-  --blue-600: #005ca9;
-  --blue-100: #e6f0fa;
+  --navy-950: #030016;
+  --navy-900: #020135;
+  --navy-800: #01004C;
+  --blue-600: #020095;
+  --blue-500: #0001A2;
+  --blue-100: #E8E8FA;
   --orange-500: #f37021;
-  --bg: #f3f5f8;
-  --surface: #ffffff;
-  --surface-alt: #f8fafc;
-  --text: #162231;
-  --muted: #5a6a7e;
-  --border: #dce3ec;
-  --success: #15803d;
-  --success-bg: #dcfce7;
-  --warning: #b45309;
-  --warning-bg: #fef3c7;
-  --danger: #b91c1c;
-  --danger-bg: #fee2e2;
+  --bg: #F5F6FA;
+  --surface: #FFFFFF;
+  --surface-alt: #F8F9FC;
+  --text: #17172B;
+  --muted: #62647A;
+  --border: #E0E2ED;
+  --success: #15803D;
+  --success-bg: #DCFCE7;
+  --warning: #B45309;
+  --warning-bg: #FEF3C7;
+  --danger: #B91C1C;
+  --danger-bg: #FEE2E2;
   --radius: 12px;
-  --shadow: 0 2px 10px rgba(18, 36, 58, 0.06);
+  --shadow: 0 2px 10px rgba(3, 0, 22, 0.07);
+  --primary: #020095;
+  --primary-hover: #01004C;
+  --primary-light: #E8E8FA;
+  --sidebar-bg: #030016;
+  --sidebar-text: #FFFFFF;
 }
 
 *, *::before, *::after {
