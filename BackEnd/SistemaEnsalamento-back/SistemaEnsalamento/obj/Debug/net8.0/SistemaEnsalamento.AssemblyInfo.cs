@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SistemaEnsalamento")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+db8ceeed9a3c54a5f9b9fefccbbee203aa86bf63")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
 [assembly: System.Reflection.AssemblyProductAttribute("SistemaEnsalamento")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SistemaEnsalamento")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
