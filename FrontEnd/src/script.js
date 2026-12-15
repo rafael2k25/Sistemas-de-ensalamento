@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const API_BASE = 'http://localhost:5143/api';
+  const API_BASE = 'https://localhost:7092/api';
   const POLLING_INTERVAL_MS = 15000;
   const TV_PAGE_SIZE = 6;
   const TV_ROTATE_MS = 10000;

@@ -1731,3 +1731,15 @@ C:\Users\tarde.cetafaju\Documents\GitHub\Sistemas-de-ensalamento\BackEnd\Sistema
 C:\Users\tarde.cetafaju\Documents\GitHub\Sistemas-de-ensalamento\BackEnd\SistemaEnsalamento-back\SistemaEnsalamento\obj\Debug\net8.0\SistemaEnsalamento.genruntimeconfig.cache
 C:\Users\tarde.cetafaju\Documents\GitHub\Sistemas-de-ensalamento\BackEnd\SistemaEnsalamento-back\SistemaEnsalamento\obj\Debug\net8.0\ref\SistemaEnsalamento.dll
 C:\Users\tarde.cetafaju\Documents\GitHub\Sistemas-de-ensalamento\BackEnd\SistemaEnsalamento-back\SistemaEnsalamento\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\tarde.cetafaju.LABFIES\Documents\GitHub\Sistemas-de-ensalamento\BackEnd\SistemaEnsalamento-back\SistemaEnsalamento\obj\Debug\net8.0\SistemaEnsalamento.csproj.AssemblyReference.cache
+C:\Users\tarde.cetafaju.LABFIES\Documents\GitHub\Sistemas-de-ensalamento\BackEnd\SistemaEnsalamento-back\SistemaEnsalamento\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\tarde.cetafaju.LABFIES\Documents\GitHub\Sistemas-de-ensalamento\BackEnd\SistemaEnsalamento-back\SistemaEnsalamento\obj\Debug\net8.0\SistemaEnsalamento.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tarde.cetafaju.LABFIES\Documents\GitHub\Sistemas-de-ensalamento\BackEnd\SistemaEnsalamento-back\SistemaEnsalamento\obj\Debug\net8.0\SistemaEnsalamento.AssemblyInfoInputs.cache
+C:\Users\tarde.cetafaju.LABFIES\Documents\GitHub\Sistemas-de-ensalamento\BackEnd\SistemaEnsalamento-back\SistemaEnsalamento\obj\Debug\net8.0\SistemaEnsalamento.AssemblyInfo.cs
+C:\Users\tarde.cetafaju.LABFIES\Documents\GitHub\Sistemas-de-ensalamento\BackEnd\SistemaEnsalamento-back\SistemaEnsalamento\obj\Debug\net8.0\SistemaEnsalamento.csproj.CoreCompileInputs.cache
+C:\Users\tarde.cetafaju.LABFIES\Documents\GitHub\Sistemas-de-ensalamento\BackEnd\SistemaEnsalamento-back\SistemaEnsalamento\obj\Debug\net8.0\SistemaEnsalamento.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\tarde.cetafaju.LABFIES\Documents\GitHub\Sistemas-de-ensalamento\BackEnd\SistemaEnsalamento-back\SistemaEnsalamento\obj\Debug\net8.0\SistemaEnsalamento.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\tarde.cetafaju.LABFIES\Documents\GitHub\Sistemas-de-ensalamento\BackEnd\SistemaEnsalamento-back\SistemaEnsalamento\obj\Debug\net8.0\SistemaEnsalamento.sourcelink.json
+C:\Users\tarde.cetafaju.LABFIES\Documents\GitHub\Sistemas-de-ensalamento\BackEnd\SistemaEnsalamento-back\SistemaEnsalamento\obj\Debug\net8.0\SistemaEnsalamento.dll
+C:\Users\tarde.cetafaju.LABFIES\Documents\GitHub\Sistemas-de-ensalamento\BackEnd\SistemaEnsalamento-back\SistemaEnsalamento\obj\Debug\net8.0\refint\SistemaEnsalamento.dll
+C:\Users\tarde.cetafaju.LABFIES\Documents\GitHub\Sistemas-de-ensalamento\BackEnd\SistemaEnsalamento-back\SistemaEnsalamento\obj\Debug\net8.0\SistemaEnsalamento.pdb

@@ -1,10 +1,14 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\tarde.cetafaju\\Documents\\GitHub\\Sistemas-de-ensalamento\\BackEnd\\SistemaEnsalamento-back\\",
+  "WorkspaceRootPath": "C:\\Users\\tarde.cetafaju.LABFIES\\Documents\\GitHub\\Sistemas-de-ensalamento\\BackEnd\\SistemaEnsalamento-back\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{08207ECA-48F7-0BFC-B885-136F7485C3AF}|SistemaEnsalamento\\SistemaEnsalamento.csproj|c:\\users\\tarde.cetafaju\\documents\\github\\sistemas-de-ensalamento\\backend\\sistemaensalamento-back\\sistemaensalamento\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{08207ECA-48F7-0BFC-B885-136F7485C3AF}|SistemaEnsalamento\\SistemaEnsalamento.csproj|solutionrelative:sistemaensalamento\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{08207ECA-48F7-0BFC-B885-136F7485C3AF}|SistemaEnsalamento\\SistemaEnsalamento.csproj|c:\\users\\tarde.cetafaju.labfies\\documents\\github\\sistemas-de-ensalamento\\backend\\sistemaensalamento-back\\sistemaensalamento\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08207ECA-48F7-0BFC-B885-136F7485C3AF}|SistemaEnsalamento\\SistemaEnsalamento.csproj|solutionrelative:sistemaensalamento\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08207ECA-48F7-0BFC-B885-136F7485C3AF}|SistemaEnsalamento\\SistemaEnsalamento.csproj|c:\\users\\tarde.cetafaju.labfies\\documents\\github\\sistemas-de-ensalamento\\backend\\sistemaensalamento-back\\sistemaensalamento\\controllers\\avisoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08207ECA-48F7-0BFC-B885-136F7485C3AF}|SistemaEnsalamento\\SistemaEnsalamento.csproj|solutionrelative:sistemaensalamento\\controllers\\avisoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -19,14 +23,27 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\tarde.cetafaju\\Documents\\GitHub\\Sistemas-de-ensalamento\\BackEnd\\SistemaEnsalamento-back\\SistemaEnsalamento\\appsettings.json",
-              "RelativeDocumentMoniker": "SistemaEnsalamento\\appsettings.json",
-              "ToolTip": "C:\\Users\\tarde.cetafaju\\Documents\\GitHub\\Sistemas-de-ensalamento\\BackEnd\\SistemaEnsalamento-back\\SistemaEnsalamento\\appsettings.json",
-              "RelativeToolTip": "SistemaEnsalamento\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-14T18:06:34.314Z",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tarde.cetafaju.LABFIES\\Documents\\GitHub\\Sistemas-de-ensalamento\\BackEnd\\SistemaEnsalamento-back\\SistemaEnsalamento\\Program.cs",
+              "RelativeDocumentMoniker": "SistemaEnsalamento\\Program.cs",
+              "ToolTip": "C:\\Users\\tarde.cetafaju.LABFIES\\Documents\\GitHub\\Sistemas-de-ensalamento\\BackEnd\\SistemaEnsalamento-back\\SistemaEnsalamento\\Program.cs",
+              "RelativeToolTip": "SistemaEnsalamento\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T18:02:55.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AvisosController.cs",
+              "DocumentMoniker": "C:\\Users\\tarde.cetafaju.LABFIES\\Documents\\GitHub\\Sistemas-de-ensalamento\\BackEnd\\SistemaEnsalamento-back\\SistemaEnsalamento\\Controllers\\AvisosController.cs",
+              "RelativeDocumentMoniker": "SistemaEnsalamento\\Controllers\\AvisosController.cs",
+              "ToolTip": "C:\\Users\\tarde.cetafaju.LABFIES\\Documents\\GitHub\\Sistemas-de-ensalamento\\BackEnd\\SistemaEnsalamento-back\\SistemaEnsalamento\\Controllers\\AvisosController.cs",
+              "RelativeToolTip": "SistemaEnsalamento\\Controllers\\AvisosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T18:02:19.782Z",
               "EditorCaption": ""
             }
           ]
