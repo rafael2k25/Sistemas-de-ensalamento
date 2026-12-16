@@ -1742,4 +1742,3 @@ C:\Users\tarde.cetafaju\Documents\GitHub\Sistemas-de-ensalamento\BackEnd\Sistema
 C:\Users\tarde.cetafaju\Documents\GitHub\Sistemas-de-ensalamento\BackEnd\SistemaEnsalamento-back\SistemaEnsalamento\obj\Debug\net8.0\SistemaEnsalamento.pdb
 C:\Users\tarde.cetafaju\Documents\GitHub\Sistemas-de-ensalamento\BackEnd\SistemaEnsalamento-back\SistemaEnsalamento\obj\Debug\net8.0\SistemaEnsalamento.genruntimeconfig.cache
 C:\Users\tarde.cetafaju\Documents\GitHub\Sistemas-de-ensalamento\BackEnd\SistemaEnsalamento-back\SistemaEnsalamento\obj\Debug\net8.0\ref\SistemaEnsalamento.dll
-C:\Users\tarde.cetafaju\Documents\GitHub\Sistemas-de-ensalamento\BackEnd\SistemaEnsalamento-back\SistemaEnsalamento\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt

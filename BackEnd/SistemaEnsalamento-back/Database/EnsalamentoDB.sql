@@ -51,7 +51,8 @@ CREATE TABLE dbo.Turmas (
     CONSTRAINT PK_Turmas PRIMARY KEY (Id),
     CONSTRAINT FK_Turmas_Cursos FOREIGN KEY (CursoId)
         REFERENCES dbo.Cursos(Id) ON DELETE NO ACTION,
-    CONSTRAINT CK_Turmas_Alunos CHECK (QtdAlunos > 0)
+    CONSTRAINT CK_Turmas_Alunos CHECK (QtdAlunos > 0),
+    CONSTRAINT CK_Turmas_Periodo CHECK (Fim >= Inicio)
 );
 GO
 
@@ -63,7 +64,8 @@ CREATE TABLE dbo.Docentes (
     Id UNIQUEIDENTIFIER NOT NULL,
     Nome NVARCHAR(150) NOT NULL,
     CargaMaximaSemanal INT NOT NULL,
-    CONSTRAINT PK_Docentes PRIMARY KEY (Id)
+    CONSTRAINT PK_Docentes PRIMARY KEY (Id),
+    CONSTRAINT CK_Docentes_CargaMaxima CHECK (CargaMaximaSemanal > 0)
 );
 GO
 
@@ -205,6 +207,8 @@ CREATE TABLE dbo.Alocacoes (
         REFERENCES dbo.Docentes(Id) ON DELETE NO ACTION,
     CONSTRAINT FK_Alocacoes_Ambientes FOREIGN KEY (AmbienteId)
         REFERENCES dbo.Ambientes(Id) ON DELETE NO ACTION,
+    CONSTRAINT FK_Alocacoes_HorariosSlots FOREIGN KEY (Turno, Slot)
+        REFERENCES dbo.HorariosSlots(Turno, Slot),
     CONSTRAINT CK_Alocacoes_Slot CHECK (Slot >= 0)
 );
 GO
@@ -232,6 +236,8 @@ GO
 CREATE INDEX IX_Alocacoes_UcId ON dbo.Alocacoes (UcId);
 CREATE INDEX IX_Alocacoes_DocenteId ON dbo.Alocacoes (DocenteId);
 CREATE INDEX IX_Alocacoes_TurmaId ON dbo.Alocacoes (TurmaId);
+CREATE INDEX IX_Alocacoes_AmbienteId ON dbo.Alocacoes (AmbienteId);
+CREATE INDEX IX_Alocacoes_Turno_Slot ON dbo.Alocacoes (Turno, Slot);
 CREATE INDEX IX_Alocacoes_TurmaId_DataAula ON dbo.Alocacoes (TurmaId, DataAula);
 GO
 

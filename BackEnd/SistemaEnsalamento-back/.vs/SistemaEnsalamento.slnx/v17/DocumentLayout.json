@@ -34,8 +34,7 @@
               "RelativeToolTip": "SistemaEnsalamento\\Properties\\launchSettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-16T17:12:33.884Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-16T17:12:33.884Z"
             },
             {
               "$type": "Document",
@@ -45,7 +44,7 @@
               "RelativeDocumentMoniker": "SistemaEnsalamento\\Program.cs",
               "ToolTip": "C:\\Users\\tarde.cetafaju\\Documents\\GitHub\\Sistemas-de-ensalamento\\BackEnd\\SistemaEnsalamento-back\\SistemaEnsalamento\\Program.cs",
               "RelativeToolTip": "SistemaEnsalamento\\Program.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAowBcAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowAoAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-15T18:02:55.862Z",
               "EditorCaption": ""
@@ -60,8 +59,7 @@
               "RelativeToolTip": "SistemaEnsalamento\\Controllers\\AvisosController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T18:02:19.782Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-15T18:02:19.782Z"
             }
           ]
         }

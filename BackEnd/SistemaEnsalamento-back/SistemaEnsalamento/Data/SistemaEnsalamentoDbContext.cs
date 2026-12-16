@@ -59,7 +59,11 @@ namespace SistemaEnsalamento.Data
 
             modelBuilder.Entity<Turma>(entity =>
             {
-                entity.ToTable("Turmas", table => table.HasCheckConstraint("CK_Turmas_Alunos", "[QtdAlunos] > 0"));
+                entity.ToTable("Turmas", table =>
+                {
+                    table.HasCheckConstraint("CK_Turmas_Alunos", "[QtdAlunos] > 0");
+                    table.HasCheckConstraint("CK_Turmas_Periodo", "[Fim] >= [Inicio]");
+                });
                 entity.HasKey(e => e.Id).HasName("PK_Turmas");
                 entity.Property(e => e.Id).ValueGeneratedNever();
                 entity.Property(e => e.Codigo).HasMaxLength(30).IsRequired();
@@ -77,7 +81,8 @@ namespace SistemaEnsalamento.Data
 
             modelBuilder.Entity<Docente>(entity =>
             {
-                entity.ToTable("Docentes");
+                entity.ToTable("Docentes", table =>
+                    table.HasCheckConstraint("CK_Docentes_CargaMaxima", "[CargaMaximaSemanal] > 0"));
                 entity.HasKey(e => e.Id).HasName("PK_Docentes");
                 entity.Property(e => e.Id).ValueGeneratedNever();
                 entity.Property(e => e.Nome).HasMaxLength(150).IsRequired();

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "bBKooJEN2C4=",
+  "dgSpecHash": "zICyzcIyV88=",
   "success": true,
-  "projectFilePath": "C:\\Users\\tarde.cetafaju\\Documents\\GitHub\\Sistemas-de-ensalamento\\BackEnd\\SistemaEnsalamento-back\\SistemaEnsalamento\\SistemaEnsalamento.csproj",
+  "projectFilePath": "c:\\Users\\tarde.cetafaju\\Documents\\GitHub\\Sistemas-de-ensalamento\\BackEnd\\SistemaEnsalamento-back\\SistemaEnsalamento\\SistemaEnsalamento.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\tarde.cetafaju\\.nuget\\packages\\azure.core\\1.41.0\\azure.core.1.41.0.nupkg.sha512",
     "C:\\Users\\tarde.cetafaju\\.nuget\\packages\\azure.identity\\1.12.1\\azure.identity.1.12.1.nupkg.sha512",
@@ -93,8 +93,8 @@
     "C:\\Users\\tarde.cetafaju\\.nuget\\packages\\system.threading.channels\\6.0.0\\system.threading.channels.6.0.0.nupkg.sha512",
     "C:\\Users\\tarde.cetafaju\\.nuget\\packages\\system.threading.tasks.extensions\\4.5.4\\system.threading.tasks.extensions.4.5.4.nupkg.sha512",
     "C:\\Users\\tarde.cetafaju\\.nuget\\packages\\system.windows.extensions\\6.0.0\\system.windows.extensions.6.0.0.nupkg.sha512",
-    "C:\\Users\\tarde.cetafaju\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.22\\microsoft.windowsdesktop.app.ref.8.0.22.nupkg.sha512",
     "C:\\Users\\tarde.cetafaju\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.22\\microsoft.netcore.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\tarde.cetafaju\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.22\\microsoft.windowsdesktop.app.ref.8.0.22.nupkg.sha512",
     "C:\\Users\\tarde.cetafaju\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.22\\microsoft.aspnetcore.app.ref.8.0.22.nupkg.sha512",
     "C:\\Users\\tarde.cetafaju\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.22\\microsoft.netcore.app.host.win-x64.8.0.22.nupkg.sha512"
   ],
