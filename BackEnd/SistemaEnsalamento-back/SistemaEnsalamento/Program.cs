@@ -34,15 +34,22 @@ builder.Services.AddCors(options =>
     options.AddPolicy("SistemaEnsalamento", policy =>
     {
         policy
-            .AllowAnyOrigin()
+            .WithOrigins(
+                "http://127.0.0.1:5500",
+                "http://localhost:5500",
+                "https://127.0.0.1:5500",
+                "https://localhost:5500")
             .AllowAnyHeader()
-            .AllowAnyMethod();
+            .AllowAnyMethod()
+            .AllowCredentials();
     });
 });
 
 var app = builder.Build();
 
+app.UseRouting();
 app.UseCors("SistemaEnsalamento");
+app.UseHttpsRedirection();
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
@@ -50,8 +57,6 @@ if (app.Environment.IsDevelopment())
     app.UseSwagger();
     app.UseSwaggerUI();
 }
-
-app.UseHttpsRedirection();
 
 app.UseAuthorization();
 

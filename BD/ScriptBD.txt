@@ -1,0 +1,468 @@
+
+-- =====================================================
+-- SISTEMA DE ENSALAMENTO E AVISOS - SENAI
+-- Banco de dados: EnsalamentoDB
+-- SGBD: SQL Server
+-- =====================================================
+
+IF DB_ID(N'EnsalamentoDB') IS NULL
+BEGIN
+    CREATE DATABASE EnsalamentoDB;
+END
+GO
+
+USE EnsalamentoDB;
+GO
+
+-- =====================================================
+-- 1. CURSOS
+-- =====================================================
+
+CREATE TABLE Cursos (
+    Id UNIQUEIDENTIFIER NOT NULL,
+    Nome NVARCHAR(150) NOT NULL,
+    TipoOferta NVARCHAR(40) NOT NULL,
+
+    CONSTRAINT PK_Cursos PRIMARY KEY (Id),
+    CONSTRAINT UQ_Cursos_Nome UNIQUE (Nome)
+);
+GO
+
+-- =====================================================
+-- 2. UNIDADES CURRICULARES
+-- =====================================================
+
+CREATE TABLE Ucs (
+    Id UNIQUEIDENTIFIER NOT NULL,
+    CursoId UNIQUEIDENTIFIER NOT NULL,
+    Nome NVARCHAR(150) NOT NULL,
+    CargaHoraria INT NOT NULL,
+    TipoAmbienteRequerido NVARCHAR(40) NOT NULL,
+
+    CONSTRAINT PK_Ucs PRIMARY KEY (Id),
+
+    CONSTRAINT FK_Ucs_Cursos
+        FOREIGN KEY (CursoId)
+        REFERENCES Cursos(Id)
+        ON DELETE NO ACTION,
+
+    CONSTRAINT CK_Ucs_Carga
+        CHECK (CargaHoraria > 0),
+
+    CONSTRAINT UQ_Ucs_Curso_Nome
+        UNIQUE (CursoId, Nome)
+);
+GO
+
+-- =====================================================
+-- 3. TURMAS
+-- =====================================================
+
+CREATE TABLE Turmas (
+    Id UNIQUEIDENTIFIER NOT NULL,
+    CursoId UNIQUEIDENTIFIER NOT NULL,
+    Codigo NVARCHAR(30) NOT NULL,
+    Turno NVARCHAR(40) NOT NULL,
+    QtdAlunos INT NOT NULL,
+    Inicio DATE NOT NULL,
+    Fim DATE NOT NULL,
+
+    CONSTRAINT PK_Turmas PRIMARY KEY (Id),
+
+    CONSTRAINT FK_Turmas_Cursos
+        FOREIGN KEY (CursoId)
+        REFERENCES Cursos(Id)
+        ON DELETE NO ACTION,
+
+    CONSTRAINT CK_Turmas_Alunos
+        CHECK (QtdAlunos > 0),
+
+    CONSTRAINT CK_Turmas_Periodo
+        CHECK (Fim >= Inicio),
+
+    CONSTRAINT UQ_Turmas_Codigo
+        UNIQUE (Codigo)
+);
+GO
+
+-- =====================================================
+-- 4. DOCENTES
+-- =====================================================
+
+CREATE TABLE Docentes (
+    Id UNIQUEIDENTIFIER NOT NULL,
+    Nome NVARCHAR(150) NOT NULL,
+    CargaMaximaSemanal INT NOT NULL,
+
+    CONSTRAINT PK_Docentes PRIMARY KEY (Id),
+
+    CONSTRAINT CK_Docentes_CargaMaxima
+        CHECK (CargaMaximaSemanal > 0)
+);
+GO
+
+-- =====================================================
+-- 5. HABILITACOES
+-- =====================================================
+
+CREATE TABLE Habilitacoes (
+    DocenteId UNIQUEIDENTIFIER NOT NULL,
+    UcId UNIQUEIDENTIFIER NOT NULL,
+
+    CONSTRAINT PK_Habilitacoes
+        PRIMARY KEY (DocenteId, UcId),
+
+    CONSTRAINT FK_Habilitacoes_Docentes
+        FOREIGN KEY (DocenteId)
+        REFERENCES Docentes(Id)
+        ON DELETE CASCADE,
+
+    CONSTRAINT FK_Habilitacoes_Ucs
+        FOREIGN KEY (UcId)
+        REFERENCES Ucs(Id)
+        ON DELETE CASCADE
+);
+GO
+
+-- =====================================================
+-- 6. DISPONIBILIDADES
+-- =====================================================
+
+CREATE TABLE Disponibilidades (
+    Id UNIQUEIDENTIFIER NOT NULL,
+    DocenteId UNIQUEIDENTIFIER NOT NULL,
+    DiaSemana NVARCHAR(40) NOT NULL,
+    Turno NVARCHAR(40) NOT NULL,
+
+    CONSTRAINT PK_Disponibilidades PRIMARY KEY (Id),
+
+    CONSTRAINT FK_Disponibilidades_Docentes
+        FOREIGN KEY (DocenteId)
+        REFERENCES Docentes(Id)
+        ON DELETE CASCADE,
+
+    CONSTRAINT UQ_Disponibilidades_Docente_Dia_Turno
+        UNIQUE (DocenteId, DiaSemana, Turno)
+);
+GO
+
+-- =====================================================
+-- 7. AMBIENTES
+-- =====================================================
+
+CREATE TABLE Ambientes (
+    Id UNIQUEIDENTIFIER NOT NULL,
+    Nome NVARCHAR(100) NOT NULL,
+    Tipo NVARCHAR(40) NOT NULL,
+    Capacidade INT NOT NULL,
+    Equipamentos NVARCHAR(500) NULL,
+
+    CONSTRAINT PK_Ambientes PRIMARY KEY (Id),
+
+    CONSTRAINT CK_Ambientes_Capacidade
+        CHECK (Capacidade > 0),
+
+    CONSTRAINT UQ_Ambientes_Nome
+        UNIQUE (Nome)
+);
+GO
+
+-- =====================================================
+-- 8. EQUIPAMENTOS
+-- =====================================================
+
+CREATE TABLE Equipamentos (
+    Id UNIQUEIDENTIFIER NOT NULL,
+    Nome NVARCHAR(100) NOT NULL,
+
+    CONSTRAINT PK_Equipamentos PRIMARY KEY (Id),
+
+    CONSTRAINT UQ_Equipamentos_Nome
+        UNIQUE (Nome)
+);
+GO
+
+-- =====================================================
+-- 9. AMBIENTE EQUIPAMENTOS
+-- =====================================================
+
+CREATE TABLE AmbienteEquipamentos (
+    AmbienteId UNIQUEIDENTIFIER NOT NULL,
+    EquipamentoId UNIQUEIDENTIFIER NOT NULL,
+
+    CONSTRAINT PK_AmbienteEquipamentos
+        PRIMARY KEY (AmbienteId, EquipamentoId),
+
+    CONSTRAINT FK_AmbienteEquipamentos_Ambientes
+        FOREIGN KEY (AmbienteId)
+        REFERENCES Ambientes(Id)
+        ON DELETE CASCADE,
+
+    CONSTRAINT FK_AmbienteEquipamentos_Equipamentos
+        FOREIGN KEY (EquipamentoId)
+        REFERENCES Equipamentos(Id)
+        ON DELETE CASCADE
+);
+GO
+
+-- =====================================================
+-- 10. UC EQUIPAMENTOS
+-- =====================================================
+
+CREATE TABLE UcEquipamentos (
+    UcId UNIQUEIDENTIFIER NOT NULL,
+    EquipamentoId UNIQUEIDENTIFIER NOT NULL,
+
+    CONSTRAINT PK_UcEquipamentos
+        PRIMARY KEY (UcId, EquipamentoId),
+
+    CONSTRAINT FK_UcEquipamentos_Ucs
+        FOREIGN KEY (UcId)
+        REFERENCES Ucs(Id)
+        ON DELETE CASCADE,
+
+    CONSTRAINT FK_UcEquipamentos_Equipamentos
+        FOREIGN KEY (EquipamentoId)
+        REFERENCES Equipamentos(Id)
+        ON DELETE CASCADE
+);
+GO
+
+-- =====================================================
+-- 11. BLOQUEIOS
+-- =====================================================
+
+CREATE TABLE Bloqueios (
+    Id UNIQUEIDENTIFIER NOT NULL,
+    AmbienteId UNIQUEIDENTIFIER NOT NULL,
+    Inicio DATETIME2 NOT NULL,
+    Fim DATETIME2 NOT NULL,
+    Motivo NVARCHAR(200) NOT NULL,
+
+    CONSTRAINT PK_Bloqueios PRIMARY KEY (Id),
+
+    CONSTRAINT FK_Bloqueios_Ambientes
+        FOREIGN KEY (AmbienteId)
+        REFERENCES Ambientes(Id)
+        ON DELETE CASCADE,
+
+    CONSTRAINT CK_Bloqueios_Periodo
+        CHECK (Fim > Inicio)
+);
+GO
+
+-- =====================================================
+-- 12. HORARIOS SLOTS
+-- =====================================================
+
+CREATE TABLE HorariosSlots (
+    Turno NVARCHAR(40) NOT NULL,
+    Slot INT NOT NULL,
+    Inicio TIME NOT NULL,
+    Fim TIME NOT NULL,
+
+    CONSTRAINT PK_HorariosSlots
+        PRIMARY KEY (Turno, Slot),
+
+    CONSTRAINT CK_HorariosSlots_Slot
+        CHECK (Slot >= 0),
+
+    CONSTRAINT CK_HorariosSlots_Periodo
+        CHECK (Fim > Inicio)
+);
+GO
+
+-- =====================================================
+-- 13. ALOCACOES
+-- =====================================================
+
+CREATE TABLE Alocacoes (
+    Id UNIQUEIDENTIFIER NOT NULL,
+    TurmaId UNIQUEIDENTIFIER NOT NULL,
+    UcId UNIQUEIDENTIFIER NOT NULL,
+    DocenteId UNIQUEIDENTIFIER NOT NULL,
+    AmbienteId UNIQUEIDENTIFIER NOT NULL,
+    DiaSemana NVARCHAR(40) NOT NULL,
+    Turno NVARCHAR(40) NOT NULL,
+    Slot INT NOT NULL,
+    DataAula DATE NULL,
+
+    CONSTRAINT PK_Alocacoes PRIMARY KEY (Id),
+
+    CONSTRAINT FK_Alocacoes_Turmas
+        FOREIGN KEY (TurmaId)
+        REFERENCES Turmas(Id)
+        ON DELETE NO ACTION,
+
+    CONSTRAINT FK_Alocacoes_Ucs
+        FOREIGN KEY (UcId)
+        REFERENCES Ucs(Id)
+        ON DELETE NO ACTION,
+
+    CONSTRAINT FK_Alocacoes_Docentes
+        FOREIGN KEY (DocenteId)
+        REFERENCES Docentes(Id)
+        ON DELETE NO ACTION,
+
+    CONSTRAINT FK_Alocacoes_Ambientes
+        FOREIGN KEY (AmbienteId)
+        REFERENCES Ambientes(Id)
+        ON DELETE NO ACTION,
+
+    -- Relacionamento composto com HorariosSlots
+    CONSTRAINT FK_Alocacoes_HorariosSlots
+        FOREIGN KEY (Turno, Slot)
+        REFERENCES HorariosSlots(Turno, Slot),
+
+    CONSTRAINT CK_Alocacoes_Slot
+        CHECK (Slot >= 0)
+);
+GO
+
+-- =====================================================
+-- 14. AVISOS
+-- =====================================================
+
+CREATE TABLE Avisos (
+    Id UNIQUEIDENTIFIER NOT NULL,
+    AlocacaoId UNIQUEIDENTIFIER NULL,
+    Tipo NVARCHAR(40) NOT NULL,
+    Mensagem NVARCHAR(500) NOT NULL,
+    CriadoEm DATETIME2 NOT NULL,
+
+    CONSTRAINT PK_Avisos PRIMARY KEY (Id),
+
+    CONSTRAINT FK_Avisos_Alocacoes
+        FOREIGN KEY (AlocacaoId)
+        REFERENCES Alocacoes(Id)
+        ON DELETE SET NULL
+);
+GO
+
+-- =====================================================
+-- 15. NOTIFICACOES
+-- =====================================================
+
+CREATE TABLE Notificacoes (
+    Id UNIQUEIDENTIFIER NOT NULL,
+    AvisoId UNIQUEIDENTIFIER NOT NULL,
+    Canal NVARCHAR(40) NOT NULL,
+    Status NVARCHAR(40) NOT NULL,
+
+    CONSTRAINT PK_Notificacoes PRIMARY KEY (Id),
+
+    CONSTRAINT FK_Notificacoes_Avisos
+        FOREIGN KEY (AvisoId)
+        REFERENCES Avisos(Id)
+        ON DELETE CASCADE
+);
+GO
+
+-- =====================================================
+-- INDICES DE CONSULTA
+-- =====================================================
+
+CREATE INDEX IX_Turmas_CursoId
+ON Turmas (CursoId);
+GO
+
+CREATE INDEX IX_Habilitacoes_UcId
+ON Habilitacoes (UcId);
+GO
+
+CREATE INDEX IX_AmbienteEquipamentos_EquipamentoId
+ON AmbienteEquipamentos (EquipamentoId);
+GO
+
+CREATE INDEX IX_UcEquipamentos_EquipamentoId
+ON UcEquipamentos (EquipamentoId);
+GO
+
+CREATE INDEX IX_Bloqueios_Ambiente_Periodo
+ON Bloqueios (AmbienteId, Inicio, Fim);
+GO
+
+CREATE INDEX IX_Alocacoes_UcId
+ON Alocacoes (UcId);
+GO
+
+CREATE INDEX IX_Alocacoes_DocenteId
+ON Alocacoes (DocenteId);
+GO
+
+CREATE INDEX IX_Alocacoes_TurmaId
+ON Alocacoes (TurmaId);
+GO
+
+CREATE INDEX IX_Alocacoes_AmbienteId
+ON Alocacoes (AmbienteId);
+GO
+
+CREATE INDEX IX_Alocacoes_Turno_Slot
+ON Alocacoes (Turno, Slot);
+GO
+
+CREATE INDEX IX_Alocacoes_TurmaId_DataAula
+ON Alocacoes (TurmaId, DataAula);
+GO
+
+CREATE INDEX IX_Avisos_CriadoEm
+ON Avisos (CriadoEm);
+GO
+
+CREATE INDEX IX_Avisos_AlocacaoId
+ON Avisos (AlocacaoId);
+GO
+
+CREATE INDEX IX_Notificacoes_Status_Canal
+ON Notificacoes (Status, Canal);
+GO
+
+CREATE INDEX IX_Notificacoes_AvisoId
+ON Notificacoes (AvisoId);
+GO
+
+-- =====================================================
+-- INDICES UNICOS DE ALOCACOES COM DATA ESPECIFICA
+-- =====================================================
+
+CREATE UNIQUE INDEX UX_Alocacoes_Ambiente_Data
+ON Alocacoes (AmbienteId, Turno, DataAula, Slot)
+WHERE DataAula IS NOT NULL;
+GO
+
+CREATE UNIQUE INDEX UX_Alocacoes_Docente_Data
+ON Alocacoes (DocenteId, Turno, DataAula, Slot)
+WHERE DataAula IS NOT NULL;
+GO
+
+CREATE UNIQUE INDEX UX_Alocacoes_Turma_Data
+ON Alocacoes (TurmaId, Turno, DataAula, Slot)
+WHERE DataAula IS NOT NULL;
+GO
+
+-- =====================================================
+-- INDICES UNICOS DE ALOCACOES RECORRENTES
+-- =====================================================
+
+CREATE UNIQUE INDEX UX_Alocacoes_Ambiente_Recorrente
+ON Alocacoes (AmbienteId, Turno, DiaSemana, Slot)
+WHERE DataAula IS NULL;
+GO
+
+CREATE UNIQUE INDEX UX_Alocacoes_Docente_Recorrente
+ON Alocacoes (DocenteId, Turno, DiaSemana, Slot)
+WHERE DataAula IS NULL;
+GO
+
+CREATE UNIQUE INDEX UX_Alocacoes_Turma_Recorrente
+ON Alocacoes (TurmaId, Turno, DiaSemana, Slot)
+WHERE DataAula IS NULL;
+GO
+
+-- =====================================================
+-- FIM DO SCRIPT
+-- =====================================================
+
+PRINT 'Banco EnsalamentoDB criado com sucesso!';
+GO

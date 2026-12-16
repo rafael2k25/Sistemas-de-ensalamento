@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\tarde.cetafaju.LABFIES\\Documents\\GitHub\\Sistemas-de-ensalamento\\BackEnd\\SistemaEnsalamento-back\\SistemaEnsalamento\\SistemaEnsalamento.csproj": {}
+    "C:\\Users\\tarde.cetafaju\\Documents\\GitHub\\Sistemas-de-ensalamento\\BackEnd\\SistemaEnsalamento-back\\SistemaEnsalamento\\SistemaEnsalamento.csproj": {}
   },
   "projects": {
-    "C:\\Users\\tarde.cetafaju.LABFIES\\Documents\\GitHub\\Sistemas-de-ensalamento\\BackEnd\\SistemaEnsalamento-back\\SistemaEnsalamento\\SistemaEnsalamento.csproj": {
+    "C:\\Users\\tarde.cetafaju\\Documents\\GitHub\\Sistemas-de-ensalamento\\BackEnd\\SistemaEnsalamento-back\\SistemaEnsalamento\\SistemaEnsalamento.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\tarde.cetafaju.LABFIES\\Documents\\GitHub\\Sistemas-de-ensalamento\\BackEnd\\SistemaEnsalamento-back\\SistemaEnsalamento\\SistemaEnsalamento.csproj",
+        "projectUniqueName": "C:\\Users\\tarde.cetafaju\\Documents\\GitHub\\Sistemas-de-ensalamento\\BackEnd\\SistemaEnsalamento-back\\SistemaEnsalamento\\SistemaEnsalamento.csproj",
         "projectName": "SistemaEnsalamento",
-        "projectPath": "C:\\Users\\tarde.cetafaju.LABFIES\\Documents\\GitHub\\Sistemas-de-ensalamento\\BackEnd\\SistemaEnsalamento-back\\SistemaEnsalamento\\SistemaEnsalamento.csproj",
-        "packagesPath": "C:\\Users\\tarde.cetafaju.LABFIES\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\tarde.cetafaju.LABFIES\\Documents\\GitHub\\Sistemas-de-ensalamento\\BackEnd\\SistemaEnsalamento-back\\SistemaEnsalamento\\obj\\",
+        "projectPath": "C:\\Users\\tarde.cetafaju\\Documents\\GitHub\\Sistemas-de-ensalamento\\BackEnd\\SistemaEnsalamento-back\\SistemaEnsalamento\\SistemaEnsalamento.csproj",
+        "packagesPath": "C:\\Users\\tarde.cetafaju\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\tarde.cetafaju\\Documents\\GitHub\\Sistemas-de-ensalamento\\BackEnd\\SistemaEnsalamento-back\\SistemaEnsalamento\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\tarde.cetafaju.LABFIES\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\tarde.cetafaju\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -44,7 +44,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
         "net8.0": {
@@ -84,7 +84,7 @@
             },
             "Swashbuckle.AspNetCore": {
               "target": "Package",
-              "version": "[6.6.2, )"
+              "version": "[8.1.4, )"
             }
           },
           "imports": [
@@ -98,6 +98,24 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.22, 8.0.22]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.win-x64",
+              "version": "[8.0.22, 8.0.22]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.22, 8.0.22]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.22, 8.0.22]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.AspNetCore.App": {
               "privateAssets": "none"
@@ -106,7 +124,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.321/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

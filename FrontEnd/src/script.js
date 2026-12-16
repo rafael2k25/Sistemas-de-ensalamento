@@ -182,7 +182,7 @@
     }
 
     const hub = new signalR.HubConnectionBuilder()
-      .withUrl('http://localhost:5143/hubs/mural')
+      .withUrl('https://localhost:7092/hubs/mural')
       .withAutomaticReconnect()
       .build();
 
